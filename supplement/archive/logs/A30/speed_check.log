@@ -1,0 +1,13 @@
+v tangent verified [94, 5, 70]
+root transverse, child eval 43 98 56
+rank tests 3 4 5
+distinct derivatives 144 nonzero pivot tests 91 9
+flag vector bits [184, 1716, 9951, 4605]
+form coefficient bits [1, 719, 3976]
+curve numerator and denominator degrees 8 8
+all three identities and nonzero separating derivative checked
+max coefficient bit length 131793
+speed identity X'(0) = a0*a1*v exact: True
+a0 numerator/denominator bits 1344 1 a1 bits 6878 173
+kappa = a0*a1 bits 8049 1 sign 1
+exit 0

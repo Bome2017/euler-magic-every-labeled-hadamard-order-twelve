@@ -1,0 +1,4 @@
+support-4 gradient rank 3
+sigma=identity fail stages ['gradient']
+support-4 system fail stages ['G0(v)']
+n=4 (no octonion block) fail stages ['gradient']

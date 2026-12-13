@@ -1,0 +1,130 @@
+\section{Introduction}\label{sec:intro}
+Let $H$ be a sign matrix of order $n$ with $HH^T=nI$, and let $\sigma$
+be a fixed-point-free involution of its index set. Write $D=\mathrm{id}$
+and $A=\sigma$. A real square matrix $X$ is \emph{feasible} if for some
+$\gamma=\gamma_X>0$
+\[
+ XX^T=\gamma I,\qquad \sum_i X_{i,Ji}^2=\gamma\quad (J=D,A).
+\]
+It is \emph{proper} if its $n^2$ entry squares are pairwise distinct.
+As in \cite{Div8}, for cells $c\ne c'$ put
+\[
+ F(X)=\max_c |nX_c^2/\gamma-1|,\qquad
+ \Delta(X)=\min_{c\ne c'}|X_c^2-X_{c'}^2|/\gamma .
+\]
+Both are invariant under positive scaling, so rational and integer
+feasible matrices give the same values. Proper feasible integer matrices
+are the Euler magic matrices of this series. Near $H$ the quantity $F$
+measures flatness and $\Delta$ measures separation of the entry squares;
+a positive \emph{linear floor} means $\Delta\ge cF$ along a sequence
+tending to $H$.
+
+\begin{theorem}[Order twelve]\label{thm:main}
+Let $n=12$. For every sign Hadamard matrix $H$ of order twelve, in its
+given labeling, and every fixed-point-free involution $\sigma$:
+\begin{enumerate}[(a)]
+\item the two skew marking gradients $\Omega_D,\Omega_A$ of
+Section~\ref{sec:family} are linearly independent;
+\item in each of the two determinant components of $O(12)$ there are a
+rational orthogonal matrix $C$ and a polynomial vector
+$X(t)\in\Q[t]^{12}$ of degree at most eight such that the matrix
+$Y(t)=A_C(X(t))$ of Section~\ref{sec:family} is feasible for every real
+$t$ with $\gamma_{Y(t)}>0$, $Y(0)$ is a positive multiple of $H$, and the
+first derivatives at $t=0$ of the $144$ normalized entry squares
+$12\,Y_c(t)^2/\gamma_{Y(t)}$ are pairwise distinct;
+\item there are proper feasible rational matrices $Y_j\to H$ with
+nonzero entries, $F(Y_j)>0$ and $\Delta(Y_j)/F(Y_j)\to c_*>0$. Moreover
+there are $c,\varepsilon_0>0$, depending on $(H,\sigma)$, such that for
+every $0<\varepsilon<\varepsilon_0$ some proper feasible integer matrix
+$M$ with nonzero entries satisfies
+\[
+ F(M)<\varepsilon,\qquad \Delta(M)>c\,\varepsilon,\qquad
+ \bigl\|\sqrt{12/\gamma_M}\,M-H\bigr\|\to0\ \text{ as }\varepsilon\to0.
+\]
+\end{enumerate}
+\end{theorem}
+
+The proof is computer-assisted. Its finite part is an exhaustive root
+test over $5\cdot12!=2{,}395{,}008{,}000$ reduced inputs, carried out
+separately in each determinant component and independently replicated
+(Section~\ref{sec:order12}). The written part reduces the theorem to that
+test. The constants depend on the labeled input. We obtain no effective
+height bound and no uniform numerical floor.
+
+\paragraph{Relation to published work.}
+The theorem extends the prescribed-labeling result of \cite{Div8}, which
+proves the same conclusion when $8\mid n$ and states that it gives no
+result for $n\equiv4\pmod 8$. Earlier releases in this series treat
+explicit families \cite{Near}, a prescribed skew labeling \cite{Skew},
+or allow a representative to be chosen in the equivalence class
+\cite{Class,Pack}. Two published ingredients are reused here and are
+not new: the spanning argument \cite[Theorem~2.3]{Div8}, whose sign
+averaging and matching determinant we transplant into one octonion block,
+and the absence of forced comparisons \cite[Theorem~6.1]{Div8}, whose
+proof needs only $4\mid n$ and $n\ge12$ (Lemma~\ref{lem:nocomp}). The
+lifting machinery is the polar descent of \cite{RJ}, used only in its
+first-order form (Lemma~\ref{lem:polar}); we need neither its rank
+condition (R) nor its higher-jet recurrence. Table~\ref{tab:new}
+separates new and reused material.
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{p{0.46\textwidth}p{0.44\textwidth}}
+\toprule
+New in this paper & Reused from published work\\
+\midrule
+Mixed quaternion--octonion family at $n\equiv4\pmod8$; spanning in
+each component (Theorem~\ref{thm:span12})
+ & Sign averaging and the order-eight matching determinant
+ \cite[Theorem~2.3]{Div8}\\
+Three-condition root criterion and modular-to-rational lift
+(Criterion~\ref{crit:three}, Lemma~\ref{lem:lift})
+ & Polar step and leaf formula \cite[Lemma~2 and (1)--(3)]{RJ}\\
+Projective root reduction and six-dimensional child quotient
+(Proposition~\ref{prop:rootred})
+ & No forced comparison \cite[Theorem~6.1]{Div8}, proof re-read for
+ $4\mid n$\\
+Order-twelve theorem in both components (Theorem~\ref{thm:main})
+ & Prescribed-window passage, as in \cite[Section~1]{Div8}\\
+Restricted-net Theorems A and B, low-rank classification of unsuccessful
+frames (Sections~\ref{sec:restricted}--\ref{sec:obstruction})
+ & ---\\
+\bottomrule
+\end{tabular}
+\caption{New and previously published material.}\label{tab:new}
+\end{table}
+
+\paragraph{Results beyond order twelve.}
+The rest of the paper studies when a fixed frame admits a successful
+root, for any $n=8k+4\ge12$. Criterion~\ref{crit:three} reduces success
+of a root to three linear-algebra conditions, and
+Proposition~\ref{prop:rootred} shows that they depend only on a point of
+a projective space of dimension seven, with the third condition living on
+a six-dimensional child quotient. On the quotient $U$ of the tangent by
+the base point, Theorem~A (Theorem~\ref{thm:A}) shows that the first two
+conditions hold generically if and only if no form of the net vanishes
+on the tangent. Theorem~B (Theorem~\ref{thm:B}) shows that finiteness of
+the joint locus $\cB=\{\rank K\le8,\ \rank\Kb\le4\}$ then gives success.
+Theorem~B is an effective certificate for a subset of the hypotheses of
+the earlier curve criterion, Theorem~\ref{thm:33.3}
+(Proposition~\ref{prop:Bimplies}). Section~\ref{sec:obstruction}
+certifies, at one exact order-twelve frame, an obstruction to every
+regular flag: $\cB$ and the full rank-at-most-eight locus coincide with
+a projective line of full rank four and restricted rank two.
+
+Section~\ref{sec:higher} separates the conditional theorems, which hold
+at every order $n=8k+4\ge12$ and are mathematical results, from
+experimental evidence about particular labelings at orders $20$ to $44$.
+Success at every labeling of any order $n\ge20$ is unproved; we do not
+claim coverage of every labeling at any such order. A further
+theorem for frames whose restricted net has only finitely many members
+of rank at most two, a dichotomy for that locus, and a general rank-four
+trap are recorded in Appendix~\ref{app:conditional}. Their independent
+review is not complete, and no result in the main text depends on them.
+
+\paragraph{Conventions.}
+All quadratic forms are identified with their symmetric matrices. For a
+form $K$ on a vector space $V$ write $B_K(x,y)=x^TKy$, $K(x)=B_K(x,x)$ and
+$K_x=B_K(x,\cdot)\in V^*$, the polar row; thus $K_x(x)=K(x)$ and
+$dK(x)=2K_x$. Ranks are over the algebraic closure unless stated.
+Statements are labeled in Section~\ref{sec:record} by the kind of
+evidence behind them.

@@ -1,0 +1,1 @@
+{"seed": 32, "n": 20, "base": 1, "labelings": 1000, "frames_per": 20, "tally": {"F2-failing frames: WD,WA scalar": 11, "F2-failing frames: dependent, not both scalar": 617, "WD,WA scalar | g3=True comp=False x8fin=False direct=True": 11, "dependent, not both scalar | g3=True comp=False x8fin=True direct=True": 617}}

@@ -1,0 +1,87 @@
+\section{Orders twenty and above}\label{sec:higher}
+\subsection{Conditional theorems at every order \texorpdfstring{$n=8k+4$}{n=8k+4}}
+Sections~\ref{sec:family}--\ref{sec:restricted} hold for every
+$n=8k+4\ge12$. Only the census of Section~\ref{sec:order12} is specific to
+order twelve. Their theorems are mathematical results at every such
+order; what they leave open is whether their hypotheses hold at every
+labeling. They give the following reduction.
+
+\begin{proposition}\label{prop:reduce}
+Let $(H,\sigma)$ be a regular labeling of order $n=8k+4\ge12$ and $Z$ a
+component of $O(n)$. If some $C\in Z$, real, complex or rational, admits a
+successful root, then the conclusions of Theorem~\ref{thm:main}(b) and (c)
+hold for $(H,\sigma)$ in $Z$, with $12$ replaced by $n$.
+\end{proposition}
+
+\begin{proof}
+Proposition~\ref{prop:open} gives a rational $C\in Z$ with
+Corollary~\ref{cor:generic} and a rational separating successful root;
+Proposition~\ref{prop:curve} and the argument of
+Section~\ref{sec:order12} apply verbatim.
+\end{proof}
+
+Noncompression and finiteness of $\cB$ are open conditions on frames
+satisfying (F1), and (F1) holds on a dense open subset of each component
+(Corollary~\ref{cor:generic}). Hence, by Theorem~B, the following three
+conditions together suffice for $(H,\sigma)$ in $Z$, and they may be
+witnessed at \emph{different} frames of $Z$:
+\begin{enumerate}[(E1)]
+\item (F1) at some frame (always true for regular labelings);
+\item[(E2)] noncompression at some frame with (F1);
+\item[(E3)] finiteness of $\cB$ at some frame with (F1).
+\end{enumerate}
+At aligned frames, Theorem~\ref{thm:aligned} and Lemma~\ref{lem:spectrum}
+reduce success to (F1), noncompression and one member of the octonion
+pencil $\langle Z_D,Z_A\rangle$ with simple spectrum. None of these
+hypotheses is proved for every labeling at any order $n\ge20$.
+
+\subsection{Experimental evidence on particular labelings}
+All computations at orders $n\ge20$ are sampling experiments on particular labelings
+drawn from Paley families and random equivalents. Each pass is a
+certificate for that labeled frame; the counts are not frequencies over
+all labelings, and they do not cover every labeling at any order.
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{@{}lp{.62\linewidth}r@{}}
+\toprule
+Order & Test & Passes\\
+\midrule
+20 & direct root test, $300$ labelings, aligned and random frames, both components & 1{,}200/1{,}200\\
+20 & first frame in each component, $20{,}000$ labelings per Paley base & 80{,}000/80{,}000\\
+20 & $1{,}600$ labelings $\times$ $100$ aligned frames & 160{,}000/160{,}000\\
+20 & aligned frames with dependent or scalar quaternion blocks & 1{,}243/1{,}243\\
+20 & Theorem~\ref{thm:aligned} applies, random aligned frames & 400/400\\
+20 & Theorem~B applies, $60$ labelings $\times$ $4$ frames & 240/240\\
+28, 36, 44 & direct root test, $100$, $60$, $40$ labelings & 800/800\\
+28, 44 & Theorem~\ref{thm:aligned} applies, random aligned frames & 160/160, 36/36\\
+\bottomrule
+\end{tabular}
+\caption{Experimental results at higher orders. Every frame at which a
+sufficient condition applied also succeeded directly.}
+\label{tab:higher}
+\end{table}
+
+\subsection{Conjectures and open problems}
+\begin{conjecture}\label{conj:higher}
+For every regular labeling of order $n=8k+4\ge20$, each component of
+$O(n)$ contains a frame with (F1), no compression and finite $\cB$.
+\end{conjecture}
+
+By Theorem~B and Proposition~\ref{prop:reduce}, the conjecture would extend
+Theorem~\ref{thm:main}(b),(c) to every regular labeling of that order. A
+weaker sufficient form, finiteness of the locus of restricted rank at most
+two, is discussed in Appendix~\ref{app:conditional}. The following are open.
+\begin{enumerate}[(i)]
+\item Conjecture~\ref{conj:higher}, or any of (E2), (E3) for all regular
+labelings at a single order $n\ge20$.
+\item Labelings with $\Omega_D,\Omega_A$ dependent. None occur at order
+twelve (Proposition~\ref{prop:census}); they are not studied here at
+$n\ge20$.
+\item Universal selection of an aligned frame whose octonion pencil has
+a member with simple spectrum. An earlier conjecture that irreducibility
+of the pair $Z_D,Z_A$ forces such a member is withdrawn: it fails for
+general real symmetric pairs, by two explicit counterexamples that the
+audit confirmed.
+\item Effective bounds: a height bound for the integer matrices of
+Theorem~\ref{thm:main}(c), or a floor $c$ uniform over labelings.
+\end{enumerate}

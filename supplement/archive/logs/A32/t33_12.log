@@ -1,0 +1,1 @@
+{"seed": 41, "n": 12, "labelings": 3000, "frames": 4, "tally": {"identity g3=True comp=False x8fin=False direct=yes": 3, "identity g3=True comp=False x8fin=True direct=yes": 2997, "other g3=True comp=False x8fin=False direct=yes": 9, "other g3=True comp=False x8fin=True direct=yes": 8991}, "contradictions": 0}

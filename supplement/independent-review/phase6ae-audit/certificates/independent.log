@@ -1,0 +1,6 @@
+PASS seed 3, all 107 g3, noncompression and discriminant identities
+B, R2 finite, archived direct [(('finite', True, 10), 71), (('line', False, 0), 1), (('line', False, 10), 13), (('line', True, 10), 22)]
+joint line (full, restricted) generic ranks [((4, 2), 1), ((5, 2), 1), ((6, 2), 12), ((6, 3), 8), ((6, 4), 8), ((7, 4), 3), ((8, 4), 3)]
+PASS five scalar R2 finite
+PASS 384/384 captured placements: independent g3, noncompression, R2 finite, simple spectrum and rational root
+PASS seed3.jsonl 080e1665ba6f28d09b91a6f47ab1d58432d7355f1b06824283651efe750a5dd7

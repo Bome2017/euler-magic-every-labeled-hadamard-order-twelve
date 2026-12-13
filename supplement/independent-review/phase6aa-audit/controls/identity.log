@@ -1,0 +1,19 @@
+Recorded four samples of 50, gradient-rank counts 195 and 5, five explicit exceptions
+case 0 W scalar True K rank 2 compressed rank 0, fixed tangent ranks 3 4
+  mod 31 ranks <=9 [(2, 1), (7, 2), (8, 29)] fail (b) at rank 8 29
+case 1 W scalar True K rank 2 compressed rank 0, fixed tangent ranks 3 4
+  mod 31 ranks <=9 [(2, 1), (8, 31)] fail (b) at rank 8 31
+case 2 W scalar True K rank 4 compressed rank 0, fixed tangent ranks 4 4
+rank-four control v [4, 1, 2, 3, 4, 0, 5, 6, 10, 7, 8, 9] F0(v) -341
+  mod 31 ranks <=9 [(4, 1), (7, 1), (8, 30)] fail (b) at rank 8 30
+case 3 W scalar True K rank 2 compressed rank 0, fixed tangent ranks 3 4
+  mod 31 ranks <=9 [(2, 1), (8, 31)] fail (b) at rank 8 31
+case 4 W scalar True K rank 2 compressed rank 0, fixed tangent ranks 3 4
+  mod 31 ranks <=9 [(2, 1), (7, 2), (8, 29)] fail (b) at rank 8 29
+case 5 W scalar False K rank 2 compressed rank 0, fixed tangent ranks 3 4
+  mod 31 ranks <=9 [(2, 1), (9, 2)] fail (b) at rank 8 0
+PASS exact counterex.py stdout, 160 fixed seed-3 roots captured
+  aligned frame 0 det 1 40 rankT1 failures
+  aligned frame 1 det -1 40 passes
+  aligned frame 2 det 1 40 passes
+  aligned frame 3 det -1 40 passes

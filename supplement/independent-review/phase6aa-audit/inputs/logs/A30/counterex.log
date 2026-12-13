@@ -1,0 +1,14 @@
+regular True
+identity gradient rank 3 crit3 over 40 roots {'rankT1': 40} full tester (False, 8, ['rank4', 'rank4', 'rank4', 'rank4', 'rank4', 'rank4', 'rank4', 'rank4'])
+random aligned 0 gradient rank 3 crit3 over 40 roots {'ok': 40} full tester (True, 1, ['ok'])
+random aligned 1 gradient rank 3 crit3 over 40 roots {'ok': 40} full tester (True, 1, ['ok'])
+random aligned 2 gradient rank 3 crit3 over 40 roots {'ok': 40} full tester (True, 1, ['ok'])
+q-blocks of FD, FA:
+[[999995      0      0      0]
+ [     0 999995      0      0]
+ [     0      0 999995      0]
+ [     0      0      0 999995]]
+[[999995      0      0      0]
+ [     0 999995      0      0]
+ [     0      0 999995      0]
+ [     0      0      0 999995]]

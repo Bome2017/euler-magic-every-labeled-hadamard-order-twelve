@@ -1,0 +1,7 @@
+FRESH positions, explicit fallback 150783 126784
+fresh normalized witness rows SHA-256 8e1ea35b283136e7c15486d76ec43d378666dbdc95041c011095a14966bbd8c0
+PASS pinned example at sigma 2, first 7, both identity mark rows equal -8 times norm row
+PASS 150783 exact polar flags and ambient regularity checks modulo 1000003
+implicit identity 23999 explicit positive 63657 explicit negative 63127
+identity-frame gradient ranks among explicit fallbacks (0,1,2,3): 0 144 124168 2472
+PASS negative controls: singular basis, bad tangent, zero child pivot and missing transversality

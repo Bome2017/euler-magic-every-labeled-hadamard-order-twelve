@@ -1,0 +1,22 @@
+bad6 entries: 12164352 of 16777216
+relax.c: In function 'main':
+relax.c:14:82: warning: ignoring return value of 'fread' declared with attribute 'warn_unused_result' [-Wunused-result]
+   14 | int main(int argc,char**argv){ bad=malloc(1<<24); FILE*f=fopen("bad6.bin","rb"); fread(bad,1,1<<24,f); fclose(f);
+      |                                                                                  ^~~~~~~~~~~~~~~~~~~~
+m=4: all-bad configuration EXISTS (10 nodes)
+000 00 6  
+m=5: all-bad configuration EXISTS (15 nodes)
+0000 000 66 7  
+m=6: all-bad configuration EXISTS (25 nodes)
+00000 0000 667 7d 7  
+m=7: all-bad configuration EXISTS (37 nodes)
+000000 00000 6677 7dd 7d 6  
+m=8: all-bad configuration EXISTS (66 nodes)
+0000000 000000 6677d 7dd7 7d9 6b b  
+m=9: all-bad configuration EXISTS (494 nodes)
+00000000 0000006 6677d1 7dd74 7d9a 6b6 b7 0  
+m=10: all-bad configuration EXISTS (42283 nodes)
+00000000a 0000006a 6677d11 7dd747 7d9a1 6b66 b76 06 6  
+m=11: all-bad configuration EXISTS (1602834 nodes)
+000000002a 000000e8a 6677d5d1 7dd70a7 7d9b91 6beb6 bee2 286 a7 1  
+m=12: all-bad configuration EXISTS (3409602388 nodes)

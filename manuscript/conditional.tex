@@ -1,0 +1,182 @@
+\section{Rank-two restricted members: Theorem C and the rank-four
+obstruction}\label{app:conditional}
+This appendix proves the results on $R_2$ used in
+Sections~\ref{sec:restricted}--\ref{sec:higher}. The order-twelve theorem
+does not depend on them. Throughout, (F1) holds, the frame is not
+compressed, ranks and loci are geometric, and
+$R_2=\{[K]\in\PP(N):\rank\Kb\le2\}$, a closed set of geometric points of
+the plane $\PP(N)$.
+
+\begin{lemma}\label{lem:A1}
+$R_2$ is finite or a projective line.
+\end{lemma}
+
+\begin{proof}
+Suppose $R_2$ contains three noncollinear points with lifts $K_1,K_2,K_3$.
+They form a basis of $N$. Put $E_i=\operatorname{im}\overline{K_i}$, of
+dimension at most two. Since $\overline{F_0}$ is a combination of the
+$\overline{K_i}$, \eqref{eq:F0rank} gives
+$6\le\rank\overline{F_0}\le\dim(E_1+E_2+E_3)\le\sum\dim E_i\le6$, so each
+$E_i$ has dimension two and the sum is direct. By symmetry
+$\ker\overline{K_i}=\ann E_i$, so in a dual basis adapted to
+$E_1\oplus E_2\oplus E_3$ each $\overline{K_i}$ is supported and
+invertible on its own $2\times2$ block, and a combination has rank twice
+the number of its nonzero coefficients. Then $R_2$ consists of the three
+points. Otherwise $R_2$ lies in a line, and a closed infinite subset of a
+projective line is the line.
+\end{proof}
+
+\begin{lemma}\label{lem:A2}
+$R_2\subseteq\cB$. In particular, finiteness of $\cB$ implies finiteness
+of $R_2$.
+\end{lemma}
+
+\begin{proof}
+Extending a basis of $T$ to one of $V$ adds three rows and three columns,
+so $\rank K\le\rank(K|_T)+6$. Since $P$ lies in the radical of $K|_T$,
+$\rank(K|_T)=\rank\Kb$. Thus $\rank\Kb\le2$ gives $\rank K\le8$, and
+$\rank\Kb\le4$ holds trivially.
+\end{proof}
+
+\begin{theorem}[Theorem C]\label{thm:C}
+Let the frame be real, with (F1), not compressed, and with $R_2$ finite.
+Then the successful roots form a dense open subset of $\PP(U)$. If the
+frame is rational, so that $P$ and the forms of $N$ are rational, there
+is a rational successful root.
+\end{theorem}
+
+\begin{proof}
+Let $Z_1\subset\PP(U)$ be the proper closed set, containing the
+nonadmissible classes, off which (1) and (2) hold (Theorem~A). The set of
+unsuccessful roots is closed (Proposition~\ref{prop:open}); we show that
+its real points do not fill $\PP^7(\R)$.
+
+Let $v$ be a real admissible root with $\bar v\notin Z_1$ at which (3)
+fails. The pivot, $H_1,H_2$ and $S$ are real, so a nonzero real
+$K=\alpha H_1+\beta H_2$ vanishes on $S$. As in Theorem~B, $K(v)=0$ and
+$\Kb$ vanishes on the six-dimensional $A_v=(S\cap T)/\langle P\rangle$, so
+$r=\rank\Kb\le4$, and $\Kb\ne0$ by noncompression. If $r\le2$, then
+$[K]\in R_2$, a finite set, and $\bar v$ lies on the proper quadric
+$Z(\Kb)$.
+
+Let $r\in\{3,4\}$ and put $Q=\Kb$. A totally isotropic subspace for $Q$
+has dimension at most $(8-r)+\lfloor r/2\rfloor=6$, and a maximal one
+contains $\rad Q$; so $\rad Q\subseteq A_v$, of dimension $8-r\ge4$.
+Since $(F_0)_P\in N_P$, $U$ embeds isometrically for $F=\overline{F_0}$
+in $P^\perp/\langle P\rangle$, which has signature $(3,7)$, so real
+$F$-isotropic subspaces have dimension at most three, and there is a real
+$d\in\rad Q$ with $F(d)\ne0$, chosen depending on $K$ only. Since
+$\rank F\ge6>r$, complete $K,F_0$ to a basis of $N$ by some
+$L\in\{F_D,F_A\}$ and put $J=\overline L$. For $M\in N_v$ the polar row
+$M_v$ is a row of $T_1$ or a combination of them, so it vanishes on
+$S\cap T$; applied to $M=F_0(v)L-L(v)F_0\in N_v$ and $d\in A_v$ this gives
+$C_d(\bar v)=0$, where
+\[
+ C_d(x)=F(x)B_J(x,d)-J(x)B_F(x,d).
+\]
+Since $\rank Q\ge3$, the complex quadric $Z(Q)$ is irreducible and
+reduced. If $C_d$ vanished identically on it, then for every $x$ on its
+affine cone the line $x+td$ would remain on the cone, because
+$d\in\rad Q$, and in $\C(t)$
+\[
+ \frac{d}{dt}\,\frac{J(x+td)}{F(x+td)}
+ =\frac{2C_d(x+td)}{F(x+td)^2}=0 .
+\]
+The denominator has leading coefficient $F(d)\ne0$, so comparing the
+coefficients of $t^2$ shows that the constant ratio is $J(d)/F(d)$ for
+every such $x$. Then $J-(J(d)/F(d))F$ vanishes on the cone and, by
+primeness and degree, is a multiple $\mu Q$. The member
+$L-(J(d)/F(d))F_0-\mu K$ is nonzero, since $K,F_0,L$ are independent, and
+it vanishes on $T$, against noncompression. Hence
+$Z(Q)\cap Z(C_d)$ has complex projective dimension at most five.
+
+To count these failures uniformly, let $\mathcal I$ be the set of real
+pairs $([K],[x])$ with $[x]=[\bar v]\notin Z_1$ for an admissible real
+root $v$, $\rank\Kb\in\{3,4\}$, $\Kb(x)=0$, and
+\[
+ B_{\overline M}(x,z)=0\quad\text{for all }M\in N_v\text{ and all }
+ z\in\rad\Kb .
+\]
+These conditions are semialgebraic: on finitely many charts, a nonzero
+evaluation pivot describes $N_v$ and fixed nonzero minors of the
+appropriate size describe $\rad\Kb$. Every failing root above with
+$r\in\{3,4\}$ gives a point $([K],[\bar v])$ of $\mathcal I$. For fixed
+$[K]$ the fibre of $\mathcal I$ lies in the real points of
+$Z(\Kb)\cap Z(C_d)$, so it has real dimension at most five. The parameter
+locus has real dimension at most one, since the locus
+$\{\rank\Kb\le4\}$ misses $[F_0]$ and is a proper closed subset of the
+plane. By the semialgebraic fibre-dimension bound, $\mathcal I$ and its
+projection to $\PP^7(\R)$ have dimension at most six.
+
+So the real unsuccessful roots lie in the union of $Z_1(\R)$, the finitely
+many proper quadrics $Z(\Kb)$ with $[K]\in R_2$, and a set of real
+dimension at most six. This union is not $\PP^7(\R)$. A closed subset of
+$\PP^7$ containing every real point is all of $\PP^7$, so the unsuccessful
+roots form a proper closed set and the successful ones a dense open set.
+When the frame data are rational this closed set is defined over $\Q$,
+rational points of $\PP^7$ outside it exist, and
+Criterion~\ref{crit:three} completes a rational flag. It is not needed
+that the projection of $\mathcal I$ be Zariski closed.
+\end{proof}
+
+\begin{corollary}\label{cor:A4}
+At a real frame with (F1) and without compression, if no root succeeds
+then $R_2$ is a projective line. Finiteness of $R_2$ is an open condition
+on frames with (F1), by the projective incidence over the (F1) locus on
+the tangent quotient bundle, whose rank is constant. Hence in (E3) of
+Section~\ref{sec:higher} finiteness of $\cB$ may be replaced by
+finiteness of $R_2$, keeping (E1), (E2) and the same component: intersect
+the open sets in the component and choose a rational real frame in the
+intersection.
+\end{corollary}
+
+\begin{proof}
+The first claim is Lemma~\ref{lem:A1} and Theorem~\ref{thm:C}. Openness
+holds because the set of frames over which the incidence
+$\{(C,[K]):\rank\Kb\le2\}$ has a fibre of positive dimension is closed,
+by upper semicontinuity of fibre dimension for this projective
+morphism. The last claim then follows from Theorem~\ref{thm:C} and
+Proposition~\ref{prop:reduce} as in Section~\ref{sec:higher}.
+\end{proof}
+
+The converse of Corollary~\ref{cor:A4} is false: at $13$ placements of
+Section~\ref{subsec:seed3}, $R_2$ is a line and roots succeed. No
+classification of unsuccessful frames follows from it.
+
+\begin{proposition}\label{prop:A5}
+At an aligned frame with (F1), let $E\subset N$ be a two-dimensional
+subspace whose members all have vanishing quaternion block, and whose
+octonion block has generic rank four on $\PP(E)$. Then no admissible
+root succeeds.
+\end{proposition}
+
+\begin{proof}
+Every member of $E$ has rank at most four: the quaternion block vanishes,
+there is no cross block at an aligned frame, and the five-minors of the
+octonion block vanish generically on $\PP(E)$, hence identically. Let $v$
+be an admissible root and choose $0\ne K\in E\cap N_v$, which exists since
+both are planes in the three-dimensional $N$, even if they coincide. Then
+$K(P)=0$, $B_K(P,v)=K_P(v)=0$ because $v\in T$, and $K(v)=0$. If (1)
+fails there is nothing to prove. Otherwise $K_P$ and $K_v$ are
+independent, since they are given by the same nonzero coefficient pair on
+the two disjoint pairs of independent rows of $T_1$. Modulo $\rad K$ the
+images of $P$ and $v$ then span a totally isotropic plane $I$ in the
+nondegenerate quotient. Its dimension $m$ is at most four, and
+$I\subseteq I^\perp$ with $\dim I^\perp=m-2$, so $m=4$ and $I^\perp=I$. Every
+$x\in S$ has $K_P(x)=K_v(x)=0$, so its image lies in $I^\perp=I$, and
+$K|_S=0$. Hence $H_1|_S,H_2|_S$ are dependent and (3) fails.
+\end{proof}
+
+Theorem~\ref{thm:obstruction}(f) is the case of the frame of
+Section~\ref{sec:obstruction}. The audit verified the hypotheses of
+Proposition~\ref{prop:A5} exactly over $\Q$, together with a rational
+point witness, at that frame, at fifteen further stored placements on ten
+labeling rows found in seed replays (among them the obstructed placement
+of Section~\ref{subsec:seed3}), and at the sixteen identity-frame
+obstructions of Remark~\ref{rem:exceptions}. At each of them full rank is
+four and restricted rank two at every point of the line $a=8(b+c)$, and
+$R_2$ is that line (verified). Among the $107$ placements of
+Section~\ref{subsec:seed3}, every one without finite $R_2$ was proved to
+have $R_2$ equal to the same line; the working note also observed scalar
+quaternion blocks at the frames it examined (experimental). A negative certificate test alone never
+proves a line, and no pattern beyond these cohorts is claimed.

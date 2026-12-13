@@ -1,0 +1,9 @@
+v tangent verified [94, 5, 70]
+root transverse, child eval 43 98 56
+rank tests 3 4 5
+distinct derivatives 144 nonzero pivot tests 91 9
+flag vector bits [184, 1716, 9951, 4605]
+form coefficient bits [1, 719, 3976]
+curve numerator and denominator degrees 8 8
+all three identities and nonzero separating derivative checked
+max coefficient bit length 131793

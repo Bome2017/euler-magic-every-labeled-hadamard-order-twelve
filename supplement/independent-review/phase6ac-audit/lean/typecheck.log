@@ -1,0 +1,24 @@
+Lean (version 4.32.2, x86_64-apple-darwin24.6.0, commit f3b06c705e6c85f5314019d5d3baab0fec5b580c, Release)
+mathlib 905b95818eb32af7874a58b427f50c1711a5e96c
+plausible e12c1910fe855cbfc38803cd4e55543906d5fa62
+LeanSearchClient c5d5b8fe6e5158def25cd28eb94e4141ad97c843
+importGraph 7e9612bf0b9ee66db3cb5b9988a35afc706f5a12
+proofwidgets 6e311e2a844da9b2cc3971187df2fe0066947b93
+aesop a7dbf0c63b694e47f425f3dcddbc0e178bb432d3
+Qq 38d591e778f100aec9762bb582f9c7f55f50e9dc
+batteries 023ce7d62a0531e22a5331e20b587817a80d49ff
+Cli 88679d088c9720c27ebdf2ba4dafe17341747f94
+Note34.lean f0c06efe18967392675bc4226c50be85522a04b211ed2eadec34e3201cf06c45
+replaying Note34
+'Note34.Oct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note34.NormalSign' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note34.RankOneClassification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note34.EightSignClasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note34.Canonical' depends on axioms: [propext, Quot.sound]
+'Note34.R6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note34.delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note34.DeltaNonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note34.FiniteImpliesNonzero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note34.NonzeroImpliesFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Note34.SimpleSpectrumCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS statements typechecked and definitions replayed. Zero theorem proofs.

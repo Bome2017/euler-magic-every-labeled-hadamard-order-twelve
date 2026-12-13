@@ -1,0 +1,15 @@
+unique rows 126784 input SHA-256 6eab731b0473f60f61bc046178a2ea293d1281da1a1280e29fe142c63f8c4b07
+orbit 0 identity gradient ranks 1, 2, 3 88 54808 904
+orbit 1 identity gradient ranks 1, 2, 3 0 16192 456
+orbit 2 identity gradient ranks 1, 2, 3 24 15880 64
+orbit 3 identity gradient ranks 1, 2, 3 32 21312 1048
+orbit 4 identity gradient ranks 1, 2, 3 0 15976 0
+total identity gradient ranks 1, 2, 3 144 124168 2472
+exact distinct gradient-rank-three triples 608
+relation / matrix rank / kernel dimension ('low rank pencil',) multiplicity 16
+relation / matrix rank / kernel dimension ((0, 1, -1), 2, 1) multiplicity 1864
+relation / matrix rank / kernel dimension ((0, 1, -1), 4, 1) multiplicity 336
+relation / matrix rank / kernel dimension ((16, 1, 1), 4, 1) multiplicity 128
+relation / matrix rank / kernel dimension ((8, 0, 1), 4, 1) multiplicity 64
+relation / matrix rank / kernel dimension ((8, 1, 0), 4, 1) multiplicity 64
+PASS all inputs obstructed at identity by gradient, compression or low rank pencil

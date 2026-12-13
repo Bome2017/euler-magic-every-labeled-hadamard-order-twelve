@@ -1,0 +1,13 @@
+jobs complete: 60 of 60
+sigma orbit 0 (size 5940): labelings 479001600, min good 4-sets 83, mean 139.9, no good sigma-invariant 4-set 217024 (0.0453%)
+   lowest counts (good 4-sets: labelings): [(83, 32), (84, 32), (85, 32), (86, 80), (87, 80)]
+sigma orbit 1 (size 1584): labelings 479001600, min good 4-sets 90, mean 139.9, no good sigma-invariant 4-set 212296 (0.0443%)
+   lowest counts (good 4-sets: labelings): [(90, 120), (91, 240), (92, 360), (93, 480), (94, 600)]
+sigma orbit 2 (size 1980): labelings 479001600, min good 4-sets 88, mean 139.9, no good sigma-invariant 4-set 172512 (0.0360%)
+   lowest counts (good 4-sets: labelings): [(88, 96), (90, 96), (91, 480), (92, 288), (93, 288)]
+sigma orbit 3 (size 495): labelings 479001600, min good 4-sets 82, mean 139.9, no good sigma-invariant 4-set 182784 (0.0382%)
+   lowest counts (good 4-sets: labelings): [(82, 96), (87, 88), (88, 384), (89, 576), (90, 480)]
+sigma orbit 4 (size 396): labelings 479001600, min good 4-sets 75, mean 139.9, no good sigma-invariant 4-set 326912 (0.0682%)
+   lowest counts (good 4-sets: labelings): [(75, 80), (81, 80), (82, 480), (84, 240), (86, 480)]
+uniform over all labelings: no good sigma-invariant 4-set 0.0439%; mean good 4-sets 139.9 of 495
+overall minimum number of good coordinate 4-sets: 75

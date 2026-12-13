@@ -1,0 +1,5 @@
+A antisymmetric -> pass for every N_D: False ; D antisymmetric -> pass for every N_A: False
+rows (N_D) passing with every N_A: 0 ; columns (N_A) passing with every N_D: 0
+sym/sym pass 2944 of 4096
+sym/sym failures by (number of -1 edges in D, in A): [((1, 1), 24), ((1, 2), 24), ((1, 3), 48), ((1, 4), 24), ((1, 5), 24), ((2, 1), 24), ((2, 2), 96), ((2, 3), 48), ((2, 4), 96), ((2, 5), 24), ((3, 1), 48), ((3, 2), 48), ((3, 3), 96), ((3, 4), 48), ((3, 5), 48), ((4, 1), 24), ((4, 2), 96), ((4, 3), 48), ((4, 4), 96), ((4, 5), 24), ((5, 1), 24), ((5, 2), 24), ((5, 3), 48), ((5, 4), 24), ((5, 5), 24)]
+sym/sym by (negative triangles in D, in A): fail/total [((0, 0), 0, 64), ((0, 2), 0, 384), ((0, 4), 0, 64), ((2, 0), 0, 384), ((2, 2), 1152, 2304), ((2, 4), 0, 384), ((4, 0), 0, 64), ((4, 2), 0, 384), ((4, 4), 0, 64)]

@@ -1,0 +1,65 @@
+PASS logs: 60 distinct jobs, all total and outcome counts; verification batches sum to 150783
+stride slots 24000 logged implicit identity rows by subtraction 23999
+sigma 0 first 0 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 0 first 1 fallback,total,nonregular,firstTry,retry,fail,stages 3 10001 0 9998 3 0 3 0 0 0 0 0 0
+sigma 0 first 2 fallback,total,nonregular,firstTry,retry,fail,stages 7 10001 0 9994 7 0 7 0 0 0 0 0 0
+sigma 0 first 3 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 0 first 4 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 0 first 5 fallback,total,nonregular,firstTry,retry,fail,stages 24 10001 0 9977 24 0 24 0 0 0 0 0 0
+sigma 0 first 6 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 0 first 7 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 0 first 8 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 0 first 9 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 0 first 10 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 0 first 11 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 1 first 0 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 1 first 1 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 1 first 2 fallback,total,nonregular,firstTry,retry,fail,stages 4 10001 0 9997 4 0 4 0 0 0 0 0 0
+sigma 1 first 3 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 1 first 4 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 1 first 5 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 1 first 6 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 1 first 7 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 1 first 8 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 1 first 9 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 1 first 10 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 1 first 11 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 2 first 0 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 2 first 1 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10000 1 0 0 0 0 1 0 0 0
+sigma 2 first 2 fallback,total,nonregular,firstTry,retry,fail,stages 4 10001 0 9996 5 0 4 0 0 1 0 0 0
+sigma 2 first 3 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 2 first 4 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 2 first 5 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 2 first 6 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 2 first 7 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 2 first 8 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 2 first 9 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 2 first 10 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 2 first 11 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 3 first 0 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 3 first 1 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 3 first 2 fallback,total,nonregular,firstTry,retry,fail,stages 4 10001 0 9997 4 0 4 0 0 0 0 0 0
+sigma 3 first 3 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 3 first 4 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 3 first 5 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 3 first 6 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 3 first 7 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 3 first 8 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 3 first 9 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 3 first 10 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 3 first 11 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 4 first 0 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 4 first 1 fallback,total,nonregular,firstTry,retry,fail,stages 1 10001 0 10000 1 0 1 0 0 0 0 0 0
+sigma 4 first 2 fallback,total,nonregular,firstTry,retry,fail,stages 3 10001 0 9998 3 0 3 0 0 0 0 0 0
+sigma 4 first 3 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 4 first 4 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 4 first 5 fallback,total,nonregular,firstTry,retry,fail,stages 8 10001 0 9993 8 0 8 0 0 0 0 0 0
+sigma 4 first 6 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 4 first 7 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 4 first 8 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 4 first 9 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 4 first 10 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+sigma 4 first 11 fallback,total,nonregular,firstTry,retry,fail,stages 0 10001 0 10001 0 0 0 0 0 0 0 0 0
+PASS original bounded C under UBSan. Totals 58 600060 0 600000 60 0 58 0 0 2 0 0 0
+rows compared byte for byte: implicit identities 60 of 60 fallback 58 of 58
+PASS every permutation at expected job rank, prefix counts agree with all 120 files

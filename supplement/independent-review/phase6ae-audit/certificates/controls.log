@@ -1,0 +1,8 @@
+PASS static comparison, two code lines, identical random-consuming calls
+PASS 33 frozen summaries, 15 failures, seed 51 absent
+PASS inherited seed 51, row 73493, slot 9, accepted frame ab09acf05269d71fb4728ffe7ad2380e3e70b3cd57eb6c49e19ddac44e555288
+PASS original seed 1 differs, no seed generation
+PASS strict gcd rejects empty, zero and nonunit families, skips zero projections
+PASS dependent redraw, infinity guard, all-zero guard, finite locus missed by three lines
+PASS exact zero family returns no gcd certificate
+PASS five scalar fixtures, 20/20 recorded probes at each in the fixed replay

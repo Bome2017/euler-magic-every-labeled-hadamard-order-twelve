@@ -1,0 +1,13 @@
+fixture 0 G3 and L0 restrictions 5 5 independent, cofactor determinant mod p 0
+  rank-six obstruction at X minus -8 times I
+fixture 1 G3 and L0 restrictions 5 5 independent, cofactor determinant mod p 767720
+  det(X+tY) = -16384*(15*t**8 + 2*t**7 - 323*t**6 + 704*t**5 + 602*t**4 - 568*t**3 + 519*t**2 - 4*t + 152)
+  rank-seven geometric points with Lambda line, affine 8 infinite 0 generic augmented rank 9
+fixture 2 G3 and L0 restrictions 5 5 independent, cofactor determinant mod p 267598
+  det(X+tY) = -16384*(28*t**8 - 38*t**7 + 217*t**6 + 214*t**5 + 24*t**4 - 84*t**3 + 9*t**2 + 166*t + 23)
+  rank-seven geometric points with Lambda line, affine 8 infinite 0 generic augmented rank 9
+fixture 3 G3 and L0 restrictions 5 5 independent, cofactor determinant mod p 0
+  rank-six obstruction at Y minus 4*sqrt(2) times I
+fixture 4 G3 and L0 restrictions 5 5 independent, cofactor determinant mod p 674599
+  det(X+tY) = -16384*(28*t**8 - 62*t**7 - 119*t**6 + 310*t**5 - 68*t**4 + 38*t**3 - 83*t**2 - 152*t + 8)
+  rank-seven geometric points with Lambda line, affine 8 infinite 0 generic augmented rank 9

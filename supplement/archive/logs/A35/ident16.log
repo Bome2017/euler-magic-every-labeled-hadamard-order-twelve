@@ -1,0 +1,18 @@
+{"row": 72815, "s": 2, "comp": false, "gcd3": "a - 8*b - 8*c", "restricted_rank_on_line": 2, "full_rank_on_line": 4, "Kq_zero_on_line": true}
+{"row": 72884, "s": 2, "comp": false, "gcd3": "a - 8*b - 8*c", "restricted_rank_on_line": 2, "full_rank_on_line": 4, "Kq_zero_on_line": true}
+{"row": 73424, "s": 2, "comp": false, "gcd3": "a - 8*b - 8*c", "restricted_rank_on_line": 2, "full_rank_on_line": 4, "Kq_zero_on_line": true}
+{"row": 73493, "s": 2, "comp": false, "gcd3": "a - 8*b - 8*c", "restricted_rank_on_line": 2, "full_rank_on_line": 4, "Kq_zero_on_line": true}
+{"row": 78021, "s": 2, "comp": false, "gcd3": "2*(a - 8*b - 8*c)"}
+{"row": 78090, "s": 2, "comp": false, "gcd3": "a - 8*b - 8*c", "restricted_rank_on_line": 2, "full_rank_on_line": 4, "Kq_zero_on_line": true}
+{"row": 78719, "s": 2, "comp": false, "gcd3": "a - 8*b - 8*c", "restricted_rank_on_line": 2, "full_rank_on_line": 4, "Kq_zero_on_line": true}
+{"row": 78788, "s": 2, "comp": false, "gcd3": "a - 8*b - 8*c", "restricted_rank_on_line": 2, "full_rank_on_line": 4, "Kq_zero_on_line": true}
+{"row": 80914, "s": 2, "comp": false, "gcd3": "a - 8*b - 8*c", "restricted_rank_on_line": 2, "full_rank_on_line": 4, "Kq_zero_on_line": true}
+{"row": 80983, "s": 2, "comp": false, "gcd3": "a - 8*b - 8*c", "restricted_rank_on_line": 2, "full_rank_on_line": 4, "Kq_zero_on_line": true}
+{"row": 81663, "s": 2, "comp": false, "gcd3": "a - 8*b - 8*c", "restricted_rank_on_line": 2, "full_rank_on_line": 4, "Kq_zero_on_line": true}
+{"row": 81732, "s": 2, "comp": false, "gcd3": "a - 8*b - 8*c", "restricted_rank_on_line": 2, "full_rank_on_line": 4, "Kq_zero_on_line": true}
+{"row": 84235, "s": 2, "comp": false, "gcd3": "a - 8*b - 8*c", "restricted_rank_on_line": 2, "full_rank_on_line": 4, "Kq_zero_on_line": true}
+{"row": 84304, "s": 2, "comp": false, "gcd3": "a - 8*b - 8*c", "restricted_rank_on_line": 2, "full_rank_on_line": 4, "Kq_zero_on_line": true}
+{"row": 85089, "s": 2, "comp": false, "gcd3": "a - 8*b - 8*c", "restricted_rank_on_line": 2, "full_rank_on_line": 4, "Kq_zero_on_line": true}
+{"row": 85158, "s": 2, "comp": false, "gcd3": "a - 8*b - 8*c", "restricted_rank_on_line": 2, "full_rank_on_line": 4, "Kq_zero_on_line": true}
+count 16
+{"row": 78021, "note": "gcd printed as 2*(a - 8*b - 8*c); rechecked: restricted_rank_on_line 2, full_rank_on_line 4"}

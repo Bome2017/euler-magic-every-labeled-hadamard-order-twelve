@@ -1,0 +1,322 @@
+\section{The restricted net and successful frames}\label{sec:restricted}
+Throughout this section $n=8k+4\ge12$, the frame $C$ is fixed, and
+\begin{description}
+\item[(F1)] $(F_0)_P,(F_D)_P,(F_A)_P$ are linearly independent.
+\end{description}
+Dimensions, ranks, components and finiteness are geometric, that is over
+an algebraic closure; rational conclusions are drawn at a rational frame.
+By (F1), $K\mapsto K_P$ is an isomorphism $N\to N_P$, $T=\ann N_P$ has
+dimension nine and $\ann T=N_P$. Put $U=T/\langle P\rangle$ (dimension
+eight), let $\Kb$ be the form induced on $U$ by $K\in N$
+(Proposition~\ref{prop:rootred}(d)), and note $\rank\Kb=\rank(K|_T)$.
+
+\begin{definition}\label{def:compressed}
+The frame is \emph{compressed} if some nonzero $K\in N$ vanishes on $T$,
+that is $\Kb=0$. Put
+\[
+ X_8=\{[K]\in\PP(N):\rank K\le8\},\qquad
+ \cB=\{[K]\in\PP(N):\rank K\le8,\ \rank\Kb\le4\},
+\]
+and for $0\ne K\in N$ let $\Lambda_K=\{K'\in N:K'_P|_{\ker K}=0\}$, which
+contains $K$.
+\end{definition}
+
+Three elementary facts are used repeatedly. A form vanishing on an
+$m$-dimensional subspace of a $d$-dimensional space has rank at most
+$2(d-m)$. A compressing member has rank at most $2(12-9)=6$. Since
+$F_0=I_4\oplus(-I_8)$ is nonsingular, $[F_0]\notin X_8$, so $X_8$ is a
+proper closed subset of the plane $\PP(N)$: finitely many points and
+curves. Finally the $F_0$-orthogonal of $T$ has dimension three, so
+\begin{equation}\label{eq:F0rank}
+ \rank\overline{F_0}\ge 9-3=6 .
+\end{equation}
+
+\subsection{Theorem A: the first two conditions}
+\begin{lemma}\label{lem:link}
+Assume (F1) and let $v\in T$ be admissible. Conditions (1) and (2) of
+Criterion~\ref{crit:three} hold at $v$ if and only if
+\[
+ \bar v\notin\rad\Kb\qquad\text{for every }K\in N\setminus\{0\},
+\]
+including members with $\Kb=0$.
+\end{lemma}
+
+\begin{proof}
+Since $S=\ker T_1$, (1) and (2) together say that the five rows
+$G_P,(H_1)_P,(H_2)_P,(H_1)_v,(H_2)_v$ are independent. The first three
+span $N_P$, so the five are dependent exactly when some nonzero
+$K\in N_v$ has $K_v\in N_P=\ann T$. As $K_v(P)=K_P(v)=0$, the restriction
+$K_v|_T$ is the pullback of $B_{\Kb}(\bar v,\cdot)$, so $K_v\in N_P$ if
+and only if $\bar v\in\rad\Kb$. That condition alone gives
+$K(v)=\Kb(\bar v)=0$, so $K\in N_v$ automatically.
+\end{proof}
+
+If $K$ compresses, $\rad\Kb=U$ and the conjunction fails at every
+admissible root. Excluding members with $\Kb=0$ would omit exactly these
+obstructions.
+
+\begin{theorem}[Theorem A]\label{thm:A}
+Assume (F1). Conditions (1) and (2) hold on a dense open subset of
+$\PP(U)$ if and only if the frame is not compressed.
+\end{theorem}
+
+\begin{proof}
+If the frame is compressed, (1)$\wedge$(2) fails everywhere by
+Lemma~\ref{lem:link}. Suppose it is not. Then $K\mapsto\Kb$ is injective
+and $\PP(N)$ is identified with a plane of forms on $U$. Consider the
+closed incidence
+$I=\{([K],[\bar v]):\bar v\in\rad\Kb\}\subset\PP(N)\times\PP(U)$, whose
+fibre over a form of rank $s$ has dimension $7-s$.
+\begin{itemize}
+\item Rank zero does not occur.
+\item There are at most two rank-one points. Three noncollinear ones
+would span the plane and force every member to have rank at most three,
+against \eqref{eq:F0rank}. On a line through two rank-one forms
+$\ell_1^2,\ell_2^2$ with $\ell_1,\ell_2$ independent, every combination
+with two nonzero coefficients has rank two.
+\item The closed locus of rank at most two misses $[\overline{F_0}]$, so
+it has dimension at most one.
+\item The rest has dimension at most two.
+\end{itemize}
+The strata contribute at most $0+6$, $1+5$ and $2+4$, so the image of $I$
+in $\PP^7$ is closed of dimension at most six. The non-admissible roots
+lie in $Z(\overline{F_0})$. Off these two proper closed sets
+Lemma~\ref{lem:link} gives (1) and (2).
+\end{proof}
+
+Theorem~A is a statement about generic roots. It does not decide (1) or
+(2) at a particular root, and it says nothing about (3).
+
+\subsection{Condition (3) and the curve criterion}
+\begin{theorem}\label{thm:33.2}
+Assume (F1) and that $X_8$ is finite. The frame has a successful root if
+and only if it is not compressed; then the successful roots contain a
+dense open subset of $\PP(U)$, and at a rational frame a rational one.
+\end{theorem}
+
+\begin{proof}
+Necessity is Lemma~\ref{lem:link}. Assume noncompression, and let $v$ be
+an admissible root with (1) and (2) from Theorem~A. If (3) fails, some
+nonzero $K\in N_v$ vanishes on the eight-dimensional $S$, so
+$\rank K\le8$, $[K]\in X_8$ and $\Kb(\bar v)=0$. Each $\Kb$ is nonzero,
+so this places $\bar v$ in a finite union of proper quadrics. Rational
+points of $\PP(U)$ are dense, and Criterion~\ref{crit:three} completes a
+rational flag.
+\end{proof}
+
+\begin{theorem}\label{thm:33.3}
+Assume (F1) and noncompression. Suppose that at the generic point $[K]$ of
+every one-dimensional component of $X_8$, $\rank K\in\{7,8\}$ and either
+\begin{enumerate}[(a)]
+\item $\Lambda_K=\langle K\rangle$, or
+\item $\dim\Lambda_K=2$ and the members of $\Lambda_K$ have a common zero
+set of codimension at least two in $\PP(U)$.
+\end{enumerate}
+Then successful roots form a dense open subset of $\PP(U)$; at a rational
+frame there is a rational one.
+\end{theorem}
+
+\begin{proof}
+Conditions (1) and (2) hold generically by Theorem~A. Suppose (1), (2)
+hold at $v$ and (3) fails, witnessed by $0\ne K\in N_v$ with $K|_S=0$ and
+$[K]\in X_8$. Isolated points of $X_8$, and the finitely many special
+points of each curve, are handled by the proper quadric $\Kb=0$ as in
+Theorem~\ref{thm:33.2}. At a generic point of a curve, $r=\rank K\in\{7,8\}$
+and the isotropic bound $8=\dim S\le12-\lceil r/2\rceil$ is attained.
+Then $\ker K\subseteq S$, since both $\dim(S\cap\ker K)\le12-r$ and
+$\dim((S+\ker K)/\ker K)\le\lfloor r/2\rfloor$ must be equalities. Every
+$K'\in N_v$ has $K'_P|_S=0$, so $N_v\subseteq\Lambda_K$. Under (a) this
+contradicts $\dim N_v=2$. Under (b) it forces $N_v=\Lambda_K$, so $\bar v$
+lies in the common zero set of $\Lambda_K$. Over a dense open of the
+curve, of constant $r$ and $\ell=\dim\Lambda_K$, the incidence
+$\{([K],[\bar v]):K'(\bar v)=0\ \forall K'\in\Lambda_K\}$ is relatively
+closed with generic fibre of dimension at most five, so its image has
+dimension at most six. The finitely many remaining images are proper
+closed sets, and density of rational points concludes as before.
+\end{proof}
+
+The identification $\Lambda_K\cong N_P\cap\operatorname{im}K$, which holds
+because $\operatorname{im}K=\ann\ker K$ and $K'\mapsto K'_P$ is injective,
+shows that the full preimage of $N_P$ under $x\mapsto K_x$ has dimension
+$12-r+\ell$. The properness of $X_8$, which comes from the invertible norm
+form, is essential: the abstract net $2x_0x_1+x_4^2$, $2x_0x_2+2x_4x_5$,
+$2x_0x_3+x_5^2$ at $P=e_0$ in twelve variables has independent gradients,
+no compression and no curve components of $X_8$, because $X_8$ is the
+whole plane, and it has no successful root.
+
+\subsection{Theorem B: a joint low-rank certificate}
+\begin{theorem}[Theorem B]\label{thm:B}
+Assume (F1), noncompression, and that $\cB$ is finite. Then successful
+roots form a dense open subset of $\PP(U)$; at a rational frame there is a
+rational one.
+\end{theorem}
+
+\begin{proof}
+Let $v$ satisfy (1) and (2). The rows $(H_1)_v|_T,(H_2)_v|_T$ are
+independent, since a dependence would put a nonzero combination in
+$\ann T=N_P$; hence $\dim(S\cap T)=9-2=7$, and $S\cap T$ contains $P$ and
+$v$. If (3) fails, some nonzero $K\in N_v$ vanishes on $S$, so
+$\rank K\le2(12-8)=8$; and $\Kb$ vanishes on the six-dimensional
+$(S\cap T)/\langle P\rangle$, so $\rank\Kb\le2(8-6)=4$. Thus $[K]\in\cB$
+and $\Kb(\bar v)=0$. Each such $\Kb$ is nonzero by noncompression. With
+$\cB$ finite, the bad roots lie in a proper closed set, and we conclude as
+in Theorem~\ref{thm:33.2}.
+\end{proof}
+
+\begin{proposition}\label{prop:Bimplies}
+For $0\ne K\in N$ with $r=\rank K$ and $\ell=\dim\Lambda_K$, under (F1),
+\[
+ \rank\Kb\le r-\ell-1 .
+\]
+Consequently, under (F1) and noncompression,
+\[
+ X_8\text{ finite}\ \Longrightarrow\ \cB\text{ finite}
+ \ \Longrightarrow\ \text{the hypotheses of Theorem~\ref{thm:33.3}}.
+\]
+\end{proposition}
+
+\begin{proof}
+The map $N_P\to(\ker K)^*$ has rank $3-\ell$, so
+$\dim(\ker K\cap T)=(12-r)-(3-\ell)$. By (F1), $P\notin\ker K$. Both
+$\ker K\cap T$ and $P$ lie in the radical of $K|_T$, which gives the bound.
+The first implication holds because $\cB\subseteq X_8$. If $\cB$ is
+finite, the generic restricted rank on every curve of $X_8$ is at least
+five, so $r\in\{7,8\}$ and $\ell\le2$, that is
+$(r,\ell)\in\{(7,1),(8,1),(8,2)\}$. For $\ell=1$ this is (a). For $\ell=2$
+take $H\in\Lambda_K$ independent of $K$; $\Kb$ has rank at least five, so
+it is irreducible, and $\overline H$ is independent of it by
+noncompression. Two such quadrics have no common factor, so their common
+zero set has codimension two, which is (b).
+\end{proof}
+
+Theorem~B is therefore not a new region of success beyond
+Theorem~\ref{thm:33.3}. Its value is that finiteness of $\cB$ is checked by
+one joint certificate (Section~\ref{subsec:certs}) without analyzing the
+curve components of $X_8$ separately. Finiteness of $X_8$ and of $\cB$ are
+open conditions on the frame, relative to (F1).
+
+\subsection{Aligned frames}
+Call $C$ \emph{aligned} if it is a signed permutation. Every entry of
+$CM(x)C^T$ is then a single signed variable, and each row involves only
+quaternion or only octonion variables. Hence every member splits as
+$K=K_q\oplus K_u$ with
+\[
+ K_q=\phi(K)=(a-n(b+c))I_4+bW_D+cW_A,\qquad
+ K_u=\psi(K)=-aI_8+bZ_D+cZ_A
+\]
+for $K=aF_0+bF_D+cF_A$, where $W_J$ and $Z_J$ are integral Gram matrices
+with constant diagonals $4$ and $n-4$. Rank and kernel are additive over
+the blocks. Put $R^u_6=\{[K]\in\PP(N):\rank\psi(K)\le6\}$.
+
+\begin{theorem}\label{thm:aligned}
+At an aligned frame assume (F1), noncompression and that $R^u_6$ is
+finite. Then the hypotheses of Theorem~\ref{thm:33.3} hold, so there are
+successful rational roots.
+\end{theorem}
+
+\begin{proof}
+Let $\Gamma$ be a curve in $X_8$. Generically on $\Gamma$, $\psi(K)$ has
+corank at most one, so additivity forces $\rank\phi(K)\le1$. A rank-one
+symmetric $4\times4$ matrix with constant diagonal is $\lambda ss^T$ with
+$s\in\{\pm1\}^4$, so
+$\{\rank\phi\le1\}=\bigcup_s\PP(\Lambda_s)$,
+$\Lambda_s=\phi^{-1}(\spn ss^T)$, and $\dim\Lambda_s\le2$ because
+$\phi(F_0)=I_4$. Thus $\Gamma=\PP(\Lambda_s)$ is a line. Either
+$\phi(\Lambda_s)=\spn ss^T$ for one $s$ and the common quaternion kernel is
+$Q_0=s^\perp$, or $\Lambda_s=\ker\phi$ and $Q_0=\R^4$. The generic rank on
+$\Gamma$ is $7$ or $8$. The polar row of $F_0$ at $P$ restricts to
+$e_0^T$ on the quaternion block, which is nonzero on $Q_0$ because $s$ has
+four nonzero entries; members of $\Lambda_s$ have quaternion polar rows
+vanishing on $Q_0$. Since $Q_0\oplus0\subseteq\ker K$ for generic
+$K\in\Gamma$, this gives $\langle K\rangle\subseteq\Lambda_K\subseteq
+\Lambda_s$, so (a) holds or $\Lambda_K=\Lambda_s$.
+
+In the second case let $e$ be the octonion component of $P$, put
+$U_0=\{u:(\psi(H)e)^Tu=0\ \forall H\in\Lambda_s\}$ and
+$W=\{(q,u)\in Q_0\oplus U_0:e_0^Tq=e^Tu\}$. Then $W\subseteq T$, the
+projection $W\to U_0$ is onto, and $W\to U$ is onto. For $H\in\Lambda_s$
+and $w=(q,u)\in W$, $\overline H([w])=H(w)=\psi(H)(u)$. So the common zero
+cones of $\Lambda_s$ on $U$ and of $\{\psi(H)|_{U_0}\}$ on $U_0$ have the
+same preimage in $W$, and their codimensions agree. In the nonscalar case
+$e\notin U_0$; only in the scalar case is $e$ a radical vector, and the
+argument through $W$ needs neither fact. Noncompression makes the
+restrictions to $U_0$ independent. Since $U_0$ has codimension at most
+two and the generic octonion rank on $\Gamma$ is at least seven, the
+generic restriction has rank at least three and is irreducible, so two
+independent members meet in codimension two. This is (b).
+\end{proof}
+
+\begin{corollary}\label{cor:aligned}
+At an aligned frame, (F1) and $R^u_6=\emptyset$ suffice, since a
+compressing member has rank at most six and hence lies in $R^u_6$. No
+condition on the quaternion blocks is needed; in particular the case of
+scalar $W_D,W_A$ is included, where an earlier argument wrongly asserted
+$\ker\phi\subseteq\Lambda_K$ at rank seven.
+\end{corollary}
+
+\begin{lemma}\label{lem:spectrum}
+Assume (F1). Then $R^u_6$ is finite if and only if some member of
+$\langle Z_D,Z_A\rangle$ has eight distinct eigenvalues. For integers
+$b,c$ and a prime $p$, if the characteristic polynomial $f$ of $bZ_D+cZ_A$
+satisfies $\gcd(f\bmod p,f'\bmod p)=1$, then $bZ_D+cZ_A$ has simple
+spectrum.
+\end{lemma}
+
+\begin{proof}
+If $M=bZ_D+cZ_A$ has simple spectrum, the line $\{[sF_0+t(bF_D+cF_A)]\}$
+has $\psi=-sI+tM$ of corank at most one everywhere, so it misses
+$R^u_6$, and a curve in a plane meets every line. Conversely, if no member
+has simple spectrum, each real symmetric $M_{b,c}$ has an eigenvalue
+$\lambda$ of geometric multiplicity at least two, so
+$[\lambda F_0+bF_D+cF_A]\in R^u_6$ for every real $(b:c)$, an infinite
+set. The certificate holds because $f$ is monic, so a nonzero
+discriminant modulo $p$ gives a nonzero discriminant over $\Z$.
+\end{proof}
+
+\subsection{Certificates and data}\label{subsec:certs}
+Finiteness of $X_8$, $\cB$ or $R^u_6$ is certified modulo a prime at a
+$p$-integral frame by showing that the locus misses a line
+$K(t)=K_1+tK_2$ of $\PP(N)$: projected minors $\det(A\,K(t)\,B)$ of the
+relevant sizes are combinations of minors by Cauchy--Binet, so every
+point of the locus on the line is a common root. The guarded test requires
+independent endpoints, skips zero polynomials, requires the gcd of the
+nonzero ones to be a nonzero constant, and checks the point at infinity.
+A geometric common zero over $\Q$ would reduce to one modulo $p$, and
+every curve in a plane meets every line, so a pass proves finiteness. The
+audit found that earlier unguarded line routines could accept an
+identically zero family; every positive exit used in this paper was traced
+and passes the guarded test (Section~\ref{sec:record}).
+
+\begin{table}[ht]\centering\small
+\begin{tabular}{lrr}
+\toprule
+Class of the $130$ selected order-twelve placements & Count & Successful\\
+\midrule
+Not compressed, $X_8$ finite & 57 & 57\\
+Not compressed, a curve in $X_8$, $\cB$ finite & 17 & 17\\
+Not compressed, a curve in $\cB$ & 38 & 37\\
+Compressed & 18 & 0\\
+\bottomrule
+\end{tabular}
+\caption{Aligned frames near the $440$ identity-frame exceptions with (F1)
+and an everywhere degenerate octonion pencil, kept when the pencil stayed
+degenerate. Classes and verdicts are exact per frame (audit
+\texttt{8c16818}); the selection is experimental. The unsuccessful frame
+in the third row is the frame of Section~\ref{sec:obstruction}.}
+\label{tab:placements}
+\end{table}
+
+The seventeen frames of the second row lie outside
+Theorem~\ref{thm:33.2} and Theorem~\ref{thm:aligned}. They satisfy
+Theorem~B, hence Theorem~\ref{thm:33.3} by
+Proposition~\ref{prop:Bimplies}; an earlier working note described them
+as escaping every earlier criterion, and that description is withdrawn.
+
+At the identity frame of order twelve the $2{,}472$ exceptions with (F1)
+split as $2{,}032$ compressed with a simple-spectrum octonion member,
+$424$ compressed with an everywhere degenerate octonion pencil, and $16$
+not compressed with a degenerate pencil. None satisfies the hypotheses of
+Theorems~\ref{thm:33.2}, \ref{thm:B} or \ref{thm:aligned}, as each must
+fail. In sampled random frames (orders $12$ to $44$) these sufficient
+conditions applied wherever they were tested and every such frame
+succeeded directly; these frequencies are experimental and are not used.

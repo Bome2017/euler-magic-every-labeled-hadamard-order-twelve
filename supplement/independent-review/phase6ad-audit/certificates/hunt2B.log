@@ -1,0 +1,4 @@
+PASS hunt2B stdout 973dcd3f83a94c8f3b31765fcaf89497a81f4ca995521bced0ebca441546615a
+stages [('G_P|S=0', 80), ('H1,H2 dependent on S', 10), ('ok', 1110), ('rankT1', 100)]
+PASS 440 pinned seeds and 130 captures b8b9c3df4472f9b58c0889b391a3b03af71c6128ce1f465fdd9ef0c4d3a73e6e
+unique target, zero-based row and slot 73493 9

@@ -1,0 +1,10 @@
+130 geometric discriminant identities, 111 exact rational successes
+(compression, finite B, finite X8, success) [((False, False, False, False), 1), ((False, False, False, True), 37), ((False, True, False, True), 17), ((False, True, True, True), 57), ((True, False, False, False), 16), ((True, True, True, False), 2)]
+17 (shift, q rank, u rank, restricted rank, Lambda at section) [((0, 0, 8, 5, 2), 15), ((0, 4, 4, 6, 1), 1), ((4, 2, 6, 5, 2), 1)]
+38 (rank, restricted rank, success) [((4, 2, False), 1), ((6, 2, True), 10), ((6, 3, True), 6), ((6, 4, True), 13), ((7, 4, True), 4), ((8, 4, True), 4)]
+scalar fixture 0 rank 8 restriction 5 simple t -28
+scalar fixture 1 rank 8 restriction 5 simple t -28
+scalar fixture 2 rank 8 restriction 5 simple t -28
+scalar fixture 3 rank 8 restriction 5 simple t -28
+scalar fixture 4 rank 8 restriction 5 simple t -28
+PASS geometry ledger 0949b93c5eeb2e6fdf80899d44ba1b27ea49ba88ca9c5406b2fb3615a7d2747c

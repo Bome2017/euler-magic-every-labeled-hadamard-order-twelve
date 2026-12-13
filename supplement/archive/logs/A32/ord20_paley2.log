@@ -1,0 +1,1 @@
+{"seed": 22, "n": 20, "base": 1, "labelings": 20000, "tally": {"det +1 first frame: success": 20000, "det +1 success within 8 frames": 20000, "det -1 first frame: success": 20000, "det -1 success within 8 frames": 20000}}

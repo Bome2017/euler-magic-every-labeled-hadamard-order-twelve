@@ -1,0 +1,149 @@
+\section{Evidence, review and contributions}\label{sec:record}
+\subsection{Kinds of evidence}
+Every statement in this paper is of one of four kinds.
+\emph{Proved}: a written argument given here.
+\emph{Verified}: an exact computation, in integers or rationals, or a
+modular computation whose conclusion lifts to characteristic zero by a
+stated argument (Lemma~\ref{lem:lift}, or the line test of
+Section~\ref{subsec:certs}).
+\emph{Experimental}: sampled frequencies; each pass certifies one instance
+and the counts prove nothing universal.
+\emph{Conjecture} or \emph{open}.
+Theorem~\ref{thm:main} is proved with a verified finite part
+(Lemma~\ref{lem:reduction}, Proposition~\ref{prop:census}).
+Theorem~\ref{thm:obstruction} is verified. Theorems~A, B, C,
+\ref{thm:33.2}, \ref{thm:33.3}, \ref{thm:aligned}, Criterion~\ref{crit:three},
+Lemmas~\ref{lem:A1}, \ref{lem:A2}, Corollary~\ref{cor:A4} and
+Propositions~\ref{prop:rootred}, \ref{prop:open}, \ref{prop:Bimplies},
+\ref{prop:A5} are proved. A certificate that a sufficient condition holds
+at a frame is verified; an exact obstruction is proved or verified; a
+sampled outcome is experimental. Every result of Sections~\ref{sec:family}, \ref{sec:roots}
+and~\ref{sec:restricted}, of Appendix~\ref{app:conditional}, and
+Proposition~\ref{prop:reduce}, holds at every order $n=8k+4\ge12$. These conditional theorems are mathematical
+results. The computations of Section~\ref{sec:higher} are experimental and
+concern particular labelings; Conjecture~\ref{conj:higher} and the listed
+problems are open, and success at every labeling of any order $n\ge20$ is
+unproved.
+
+\subsection{Correspondence of proofs and evidence}
+\begin{center}\small
+\begin{tabular}{@{}p{.30\linewidth}p{.64\linewidth}@{}}
+\toprule
+Statement & Evidence in the supplement\\
+\midrule
+Theorem~\ref{thm:span12}, Lemma~\ref{lem:nocomp} &
+written proofs; the order-eight matching rows recomputed inside an
+order-twelve mixed frame; audit \texttt{71952e7}\\
+Criterion~\ref{crit:three}, Lemma~\ref{lem:lift} &
+written proofs; audit \texttt{88472ba} (item 116)\\
+Lemma~\ref{lem:reduction} &
+row group, orbit and coverage checker; audits \texttt{71952e7},
+\texttt{88472ba}\\
+Proposition~\ref{prop:census} &
+original run logs; independent two-component census at two primes,
+exception list, fresh flags at all $150{,}783$ logged positions; audit
+\texttt{88472ba} (item 119)\\
+Remark~\ref{rem:exceptions} &
+exact characteristic-zero classification of all $126{,}784$
+identity-frame exceptions; audit \texttt{ccf8fc9} (item 124)\\
+Proposition~\ref{prop:rootred}, Theorems~\ref{thm:33.2},
+\ref{thm:33.3}, Proposition~\ref{prop:open} &
+written proofs; audit \texttt{ccf8fc9} (items 121--123, 126)\\
+Theorem~\ref{thm:aligned}, Lemma~\ref{lem:spectrum} &
+written proofs, simple-spectrum certificate; audit \texttt{85cd6a0}
+(items 127--131)\\
+Lemma~\ref{lem:link}, Theorems~A, B, Proposition~\ref{prop:Bimplies} &
+written proofs, guarded joint-locus certificate; audit \texttt{8c16818}
+(items 136--139)\\
+Table~\ref{tab:placements}, Theorem~\ref{thm:obstruction} &
+seed-$51$ replay log, frame data file, symbolic checker, exact witness;
+audit \texttt{8c16818} (items 140, 141)\\
+Lemmas~\ref{lem:A1}, \ref{lem:A2}, Theorem~C, Corollary~\ref{cor:A4},
+Proposition~\ref{prop:A5} &
+written proofs incorporating the audit's replacement arguments; exact line
+and witness checks; audit \texttt{0105477} (items 142--145)\\
+Section~\ref{subsec:seed3}, escape experiment of
+Section~\ref{sec:obstruction} &
+seed-$3$ ledger rebuilt over $\Z$ ($93$ certified by Theorem~C); $384$
+captured placements checked over $\Q$; audit \texttt{0105477} (items 146,
+148); stored direct counts experimental\\
+Table~\ref{tab:higher} &
+sampling logs; experimental only\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Independent review}
+Each step was reviewed by an independent AI-assisted audit in a separate
+private branch, with its own implementations, before being used here. The
+audits are identified by commit: \texttt{71952e7} (order-twelve reduction
+and mixed spanning), \texttt{77204dd} (first-order formulas and the
+speed comparison), \texttt{88472ba} (root criterion and the
+two-component census), \texttt{ccf8fc9} (root reduction, curve criteria
+and the exception classification), \texttt{85cd6a0} (aligned frames and
+simple spectrum), \texttt{8c16818} (Theorems~A and B and the recovered
+frame) and \texttt{0105477} (Appendix~\ref{app:conditional}, the seed-$3$
+ledger and the escape experiment). The proofs of Theorem~C and
+Proposition~\ref{prop:A5} given here incorporate the replacement arguments
+of audit \texttt{0105477}. The audits made the following corrections, all
+adopted here: the
+census of the first run establishes at least one component, and both
+components rest on the second census; the quantifier in
+Lemma~\ref{lem:link} includes members with $\Kb=0$; the hypotheses of
+Theorem~B imply those of Theorem~\ref{thm:33.3}; an inclusion used for
+the scalar-block case at rank seven was false and is replaced by the
+argument of Theorem~\ref{thm:aligned}; the octonion unit is a radical
+vector only in the scalar case; line tests must reject an identically
+zero family; Theorem~C needs a real frame, the fixed-direction
+comparison on the complex quadric and a uniformly defined incidence, and
+gives rational conclusions only for rational data;
+Proposition~\ref{prop:A5} is proved pointwise at every root; the
+multiplication tables are the fixed integral ones, the polar-row
+self-evaluations carry no factor two, the leaf uses a tangent direction,
+the final curve is normalized by $X(0)=P$, and the prescribed window
+needs $\varepsilon<2At_0$; and the escape experiment has sixteen
+labelings and $384$ placements (a path-only replay that also read an
+appended erratum row ran $24$ extra trials, which are excluded). The reproducing seed of the frame in
+Section~\ref{sec:obstruction} is $51$, not $1$ as an earlier handoff
+stated. These checks are AI-assisted; they are not independent human peer
+review or end-to-end formal verification.
+
+\subsection{Contributions, AI use and verification}
+Sanjit Singh Mehat directed the research, selected its mathematical
+objectives, established the verification requirements, coordinated the
+investigations, determined their scope and stopping conditions, and takes
+responsibility for the selection, integration and presentation of the
+results.
+
+ChatGPT contributed substantive mathematical development, including the
+direct polar-descent approach, development of the three-condition root
+criterion, the strengthened incidence argument, the projective root and
+child quotient reductions, the removal of the quaternion independence
+condition, and the proposed restricted-net Theorems A, B and C. These
+contributions were communicated and coordinated through the author.
+
+Claude Duet developed the mathematical arguments, established the
+order-twelve reduction, implemented and executed the original exhaustive
+census, developed the subsequent proofs, conducted the recorded
+computational investigations, and prepared the manuscript and
+reproducibility package.
+
+Codex performed the independent AI-assisted mathematical and
+computational audits, including the separate verification of both
+determinant components, exact obstruction classifications, proof
+corrections, recovery of the reproducing seed and verification of the
+exceptional frame.
+
+AI assistance was used throughout the mathematical development,
+implementation, verification and writing. The accompanying review and
+evidence records distinguish written mathematical arguments,
+computer-assisted proofs and experimental findings.
+These AI-assisted investigations do not constitute independent human peer
+review or end-to-end formal verification.
+
+\subsection{Archive}
+The research was frozen at commit
+\texttt{3ec49f89bedeee68d5688344e316b7dc1677594d} of the private research
+repository. Working notes are preserved unchanged; where this paper
+corrects one of them, the correction is stated here and not edited into
+the note.

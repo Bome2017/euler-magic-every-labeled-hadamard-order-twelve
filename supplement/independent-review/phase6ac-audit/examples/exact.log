@@ -1,0 +1,7 @@
+R commutant dimension 2 word span through length six 32
+R characteristic polynomial equals a quartic square over Z[b,c]
+S commutant dimension 1 word span through length six 64
+S congruence determinant -32348 trailing determinant -69*b**2 - 124*b*c + 16*c**2
+S two moving kernel vectors, generic nullity two, characteristic polynomial divisible by t^2
+S positive definite shift verified by leading principal minors 515
+PASS both exact examples

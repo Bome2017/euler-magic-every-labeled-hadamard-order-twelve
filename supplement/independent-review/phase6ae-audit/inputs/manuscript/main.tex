@@ -1,0 +1,92 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[hmargin=1.04in,vmargin=0.99in,headheight=14pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,booktabs,microtype,xcolor}
+\usepackage[shortlabels]{enumitem}
+\usepackage{fancyhdr,xurl}
+\definecolor{deepblue}{RGB}{16,66,101}
+\usepackage[colorlinks=true,linkcolor=deepblue,citecolor=deepblue,urlcolor=deepblue,
+ pdftitle={Rational Separating Curves at Every Labeled Order-Twelve Hadamard Matrix and Low-Rank Obstructions to Polar Descent},
+ pdfauthor={Sanjit Singh Mehat}]{hyperref}
+\pagestyle{fancy}
+\fancyhf{}\lhead{\small\itshape Separating curves at order twelve}
+\rhead{\small Research preprint draft}\cfoot{\thepage}
+\setlength{\emergencystretch}{1.4em}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\setlist{itemsep=2pt,topsep=4pt}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{criterion}[theorem]{Criterion}
+\newtheorem*{theoremA}{Theorem A}
+\newtheorem*{theoremB}{Theorem B}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{question}[theorem]{Question}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\diag}{\operatorname{diag}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\rad}{\operatorname{rad}}
+\newcommand{\ann}{\operatorname{ann}}
+\newcommand{\spn}{\operatorname{span}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\cB}{\mathcal B}
+\newcommand{\Kb}{\overline K}
+\title{\vspace{-1.0cm}\Large\bfseries Rational Separating Curves at Every Labeled\\
+Order-Twelve Hadamard Matrix and Low-Rank\\ Obstructions to Polar Descent}
+\author{Sanjit Singh Mehat\\[-1pt]\small Independent Researcher}
+\date{\small December 2026 \quad$\cdot$\quad Research preprint, private draft}
+\begin{document}
+\maketitle
+\begin{abstract}
+Fix a sign Hadamard matrix of order twelve in its given labeling,
+together with the diagonal and a second transversal given by a
+fixed-point-free involution. We prove that in each of the two
+determinant components of the orthogonal group there is a rational
+conjugator and a rational curve of common degree at most eight through
+this matrix along which every member is an Euler magic matrix, with
+pairwise distinct first derivatives of all normalized entry squares.
+Consequently proper integer Euler magic matrices approach every such
+input with a positive linear separation floor in every sufficiently
+small prescribed window. The earlier prescribed-labeling theorem
+required the order to be divisible by eight. The proof combines a
+quaternion--octonion family of conjugated matrices, polar descent on
+three quadrics in twelve variables, a three-condition root criterion
+with a modular-to-rational lift, and an exhaustive computation over
+$5\cdot 12!$ reduced inputs in each component.
+We then analyze unsuccessful frames. Root conditions descend to a
+projective space of dimension seven and a six-dimensional child
+quotient. On the quotient of the tangent by the base point, the first
+two conditions hold generically exactly when no form of the net
+vanishes on the tangent, and a joint locus of low full and restricted
+rank controls the third. We certify an exact frame at which every
+regular flag fails: both low-rank loci are one projective line of
+full rank four and restricted rank two. The criteria are theorems at every
+order $n\equiv4\pmod8$; success at every labeling of order at least twenty
+is unproved, and our computations there concern particular labelings only.
+The proof is computer-assisted; the constants depend on the labeled
+input and no effective height bound is obtained.
+\end{abstract}
+
+\input{intro}
+\input{family}
+\input{roots}
+\input{order12}
+\input{restricted}
+\input{obstruction}
+\input{higher}
+\input{record}
+\appendix
+\input{conditional}
+\input{references}
+\end{document}

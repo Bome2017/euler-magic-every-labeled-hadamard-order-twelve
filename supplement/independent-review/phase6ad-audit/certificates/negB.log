@@ -1,0 +1,2 @@
+PASS negB stdout 491ce885f40c706967e206cd3d2065f1d2df5fb0295bfa4fdbc2c01b5f0c2b6f
+stages [('G_P|S=0', 1776), ('H1,H2 dependent on S', 48), ('rankT1', 5592)]

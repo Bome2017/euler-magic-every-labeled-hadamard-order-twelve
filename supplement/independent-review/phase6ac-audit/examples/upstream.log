@@ -1,0 +1,4 @@
+PASS counterex34.log b636e100741fd890a1267e11283b700df07ddb30687a7ef32657d722d76455ff
+{"R": {"commutant_dim": 2, "algebra_dim": 32, "simple_spectrum_member_found": false}, "S": {"commutant_dim": 1, "algebra_dim": 64, "simple_spectrum_member_found": false, "corank_at_random_member": 2}}
+PASS fixed examples 31b2eb33081342b9a92a68eac1d5c8edf282ce90c998275d5fd7dd16c35d3c12
+strict nonzero gcd checks R,S 20 20 minimum degrees 4 1

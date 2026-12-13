@@ -1,0 +1,11 @@
+PASS exact supplied prefix and 77204dd speed file digest
+PASS archived replay, own JSON, comparison output a0 equal True a1 equal True products equal True
+PASS curve and flag hashes from 77204dd
+a0 bits 1344 1
+a1 bits 6878 173
+PASS all 12 quotient-rule derivatives, speed a0*a1 a positive 8049-bit integer
+exact limiting Delta/F 59971929549891786793909614257943955295495573288672795956778655747982410289469/60800559051552747432464691080967247694419077843063745457865266350200929068945532250
+limiting Delta/F 9.863713506161e-07
+PASS scaled parameter 2 Delta/F 1.105787874440e-05
+PASS scaled parameter 4 Delta/F 5.772451294099e-07
+PASS scaled parameter 6 Delta/F 9.822801043982e-07

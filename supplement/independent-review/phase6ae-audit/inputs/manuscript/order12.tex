@@ -1,0 +1,131 @@
+\section{Proof of the order-twelve theorem}\label{sec:order12}
+\subsection{Reduction to five lists of column permutations}
+Signed monomial changes act on labeled inputs. For sign matrices
+$D_1,D_2$ and a permutation matrix $R$ of $\rho$ put
+\[
+ H'=RD_1HD_2R^T,\qquad C'=RD_1C,\qquad \sigma'=\rho\sigma\rho^{-1}.
+\]
+Then $A_{C'}(x)=RD_1A_C(x)D_2R^T$ with the same paired blocks $M(x)$.
+The two marked sums are unchanged as polynomials in $x$, $F_0$ does not
+involve $H$ or $C$, cell squares are permuted, and the base point is
+unchanged. Hence the net, the tangent, every flag test and its outcome
+are transported, separation is preserved, and $\Omega_J$ is conjugated
+by $RD_1$, which preserves regularity. The determinant sign is
+multiplied by $\det(RD_1)$, so transport may exchange the components; a
+success in \emph{both} components is transported to a success in both.
+
+All Hadamard matrices of order twelve are equivalent; this classical fact
+is also reproved by the classification checker of the audit
+(Section~\ref{sec:record}), which dephases, normalizes the first two
+supports and finds a single orbit of completions. Write a labeled input as
+$r_is_jH_{p(i),q(j)}$ for a fixed representative $H$. After a simultaneous
+relabeling only the column permutation $\pi=qp^{-1}$ remains, and a lifted
+row symmetry $(g,c)$ of $H$ sends $(\pi,\sigma)$ to
+$(c\pi g^{-1},g\sigma g^{-1})$.
+
+\begin{lemma}[Verified]\label{lem:reduction}
+The lifted row symmetries form a group of order $95{,}040$. It has five
+orbits on the $10{,}395$ fixed-point-free involutions of $\{1,\dots,12\}$,
+of sizes $5940$, $1584$, $1980$, $495$ and $396$. Hence every labeled
+input of order twelve is transported to one of the
+$5\cdot12!=2{,}395{,}008{,}000$ pairs $(\pi,\sigma_i)$ with $\pi\in S_{12}$
+and $\sigma_i$ one of five fixed representatives.
+\end{lemma}
+
+The orbit sizes sum to $10{,}395$, so the five representatives cover all
+involutions; no inequivalence of distinct reduced pairs is needed.
+
+\subsection{The census}
+For each reduced pair and each determinant sign, the census tests
+integral signed-permutation conjugators $C$ with
+Criterion~\ref{crit:three} over $\F_p$, pivot $G=F_0$. Every test is a
+nonvanishing of explicit minors, so a pass is a certificate and, by
+Lemma~\ref{lem:lift}, a rational successful flag at that integral $C$.
+
+\begin{proposition}[Computer-assisted, independently replicated]
+\label{prop:census}
+For each of the $2{,}395{,}008{,}000$ reduced pairs:
+\begin{enumerate}[(a)]
+\item the labeling is regular;
+\item in each determinant component there is an integral signed
+permutation $C$ satisfying Corollary~\ref{cor:generic}(i) and a root
+satisfying (1)--(3) of Criterion~\ref{crit:three} over $\F_p$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}[Description of the computation]
+Two independent implementations were run.
+\begin{enumerate}[(1)]
+\item The original run, at $p=1{,}000{,}003$, tested random frames until
+one passed, in whichever component came first. It records
+$2{,}394{,}876{,}433$ first-attempt passes and $131{,}567$ later passes,
+of which $126{,}784$ needed a second frame, with no failure and no
+nonregular pair. It proves (a) and (b) for at least one component.
+\item The independent census of the audit (commit \texttt{88472ba}) treats
+both components separately, starting at $C=I$ and at
+$C=\diag(-1,1,\dots,1)$. Regularity: on the $28$ edges inside the last
+eight positions the Gram determinant of the two marking rows is positive
+for all $99{,}792{,}000$ suffix cases, so (a) holds for every pair. A
+shared test on the eight octonion coordinates, sufficient for (1)--(3) at
+all $24$ prefix orders and both signs, settles $2{,}394{,}239{,}088$
+pairs. The remaining $768{,}912$ pairs receive full tests in each
+component, with replacement frames of the prescribed determinant where
+needed; at most two extra frames were used. Complete runs at $p=8191$
+(with an exact-key result cache) and $p=10007$ (no cache, under
+undefined-behavior sanitization) give the same counts: $2{,}395{,}008{,}000$
+successes in each component and zero failures.
+\end{enumerate}
+The bijection between the loop and all column permutations is checked by
+exact counters, each of which must reach $11!$. The audit also
+authenticates $12{,}000$ archived certificate rows of run (1) and
+regenerates and checks fresh flags at all $150{,}783$ positions its logs
+name.
+\end{proof}
+
+\begin{remark}[Identity-frame exceptions]\label{rem:exceptions}
+At $C=I$ exactly $126{,}784$ reduced pairs have no successful root. The
+audit proves each failure in characteristic zero and classifies them:
+$124{,}312$ have dependent gradients at $P$, $2{,}456$ have a nonzero
+member of the net vanishing on the tangent (\emph{compressed},
+Section~\ref{sec:restricted}), and $16$ have an obstructing pencil of rank
+at most four (Section~\ref{sec:obstruction}). These are obstructions at
+one frame, not at the labeling.
+\end{remark}
+
+\subsection{From certificates to curves and windows}
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Transport reduces to the reduced pairs. Part (a) is
+Proposition~\ref{prop:census}(a). For (b), fix a component $Z$.
+Proposition~\ref{prop:census}(b) and Lemma~\ref{lem:lift} give a point of
+$Z$ with a successful root. Proposition~\ref{prop:open} gives a rational
+$C\in Z$ satisfying Corollary~\ref{cor:generic} and a rational separating
+successful root $v$, and Proposition~\ref{prop:curve} gives $X(t)$ of
+degree at most eight. The normalized squares $z_c=12Y_c^2/\gamma$ satisfy
+$z_c(0)=1$, and \eqref{eq:slope} with separation gives pairwise distinct
+$z_c'(0)$. The conjugator for (b) may differ from the integral frame that
+certified existence.
+
+For (c) put $A=\max_c|z_c'(0)|$ and
+$D=\min_{c\ne d}|z_c'(0)-z_d'(0)|$; both are positive, since the
+$z_c'(0)$ are distinct and sum to zero (the $z_c$ sum to $n^2$). On a small
+interval $0<t<t_0$ all entries of $Y(t)$ are nonzero, $\gamma>0$, and by
+Taylor's theorem
+\[
+ F(Y(t))<2At,\qquad \Delta(Y(t))>Dt/24 .
+\]
+Also $F(Y(t))=At+O(t^2)$ and $\Delta(Y(t))=Dt/12+O(t^2)$, so along rational
+$t_j\downarrow0$ the matrices $Y_j=Y(t_j)$ are proper, feasible and
+rational with $\Delta/F\to c_*=D/(12A)$. For $\varepsilon<3At_0$ choose
+rational $t\in(\varepsilon/(3A),\varepsilon/(2A))$ and let $M$ be $Y(t)$
+times a positive common denominator. Both $F$ and $\Delta$ are scale
+invariant, so $F(M)<\varepsilon$ and $\Delta(M)>D\varepsilon/(72A)$. As
+$\varepsilon\to0$, $\sqrt{12/\gamma_M}\,M=\sqrt{12/\gamma}\,Y(t)\to H$.
+\end{proof}
+
+\begin{remark}[What is not claimed]
+The theorem is an existence statement with a finite exhaustive part. No
+separating curve is listed per labeling, no effective height bound or
+uniform floor over labelings is obtained, and counts over reduced pairs
+are not frequencies for uniformly random labeled matrices. The order-twelve
+census says nothing about orders $n\ge20$.
+\end{remark}

@@ -1,0 +1,156 @@
+\section{An exact frame at which every regular flag fails}\label{sec:obstruction}
+Theorem~\ref{thm:main} needs one successful frame per labeling and
+component. Section~\ref{sec:restricted} gives sufficient conditions for a
+frame to succeed. This section shows that the low-rank loci there are not
+an artifact of the proofs: at one explicit aligned frame of order twelve,
+$X_8$ and $\cB$ are a single projective line of members of rank four, the
+frame is not compressed, and no root succeeds.
+
+\subsection{The frame}
+Let $H$ be the representative of the census (rows listed, $+$ for $1$):
+\begin{center}\scriptsize$\begin{array}{c}
++ + + + + + + + + + + + \\
+- + + - + + + - - - + - \\
+- - + + - + + + - - - + \\
+- + - + + - + + + - - - \\
+- - + - + + - + + + - - \\
+- - - + - + + - + + + - \\
+- - - - + - + + - + + + \\
+- + - - - + - + + - + + \\
+- + + - - - + - + + - + \\
+- + + + - - - + - + + - \\
+- - + + + - - - + - + + \\
+- + - + + + - - - + - +
+\end{array}$\end{center}
+With zero-based indices, the labeled matrix is $X_{ij}=H_{i,\pi(j)}$ for
+$\pi=(0,7,4,2,9,3,5,1,11,8,10,6)$ (images listed), the marks are the
+identity and the involution $\sigma=(0\,1)(2\,3)(4\,5)(6\,7)(8\,11)(9\,10)$,
+and the conjugator $C$ is the signed permutation whose columns are, in
+one-based notation,
+\[
+ -e_1,\ e_2,\ e_3,\ -e_4,\ -e_{10},\ e_{12},\ e_9,\ -e_{11},\ -e_6,\
+ -e_8,\ e_5,\ e_7 .
+\]
+The exact integer matrices of $F_0,F_D,F_A$ are in the supplement.
+
+\begin{theorem}[Verified exactly]\label{thm:obstruction}
+At this frame put $G=F_0$, $D=F_D+8G$ and $A=F_A+8G$, an invertible change
+of basis of $N$. Then:
+\begin{enumerate}[(a)]
+\item the quaternion and cross blocks of $D$ and $A$ vanish, and the polar
+rows at $P$ of $G,D,A$ are
+$q_0-u_0$, $4(u_1-u_2+u_3)$ and $-4u_3$; so (F1) holds and $T$ is
+$\{q_0=u_0,\ u_1=u_2,\ u_3=0\}$;
+\item for $K=bD+cA$,
+\[
+ \tfrac18K(q,u)=(u_0,\ u_1+u_2,\ u_5)\,L\,(u_1-u_2,\ u_3,\ u_6)^T,\qquad
+ L=\begin{pmatrix}b&b-c&0\\0&c&-b\\-c&0&c-b\end{pmatrix},
+\]
+with $\det L\equiv0$ and $2\times2$ minors $-b^2$ and $c^2$; hence every
+nonzero member of $\langle D,A\rangle$ has rank exactly four;
+\item on $T$, $\tfrac18K=u_6(-2bu_1+(c-b)u_5)$, so every nonzero member
+has restricted rank two, and the frame is not compressed;
+\item $\det(wI_8-K_u/4)=w^4(w^2-3b^2+2bc-3c^2)^2$, and every member off
+the line $\PP\langle D,A\rangle$ has rank at least ten;
+\item consequently $\cB=X_8=\PP\langle D,A\rangle$ as sets; in the
+original coefficients this is the line $a=8(b+c)$;
+\item no admissible root is successful.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+(a)--(d) are exact polynomial identities in the integer matrices. Three
+linear forms $u_0,u_1+u_2,u_5$ and three forms $u_1-u_2,u_3,u_6$ are
+independent, so the off-diagonal symmetric form in (b) has rank
+$2\rank L=4$. In (c) the restrictions of $D$ and $A$ are independent, and
+$G|_T$ contains a $q_1^2$ term absent from both, so the three restrictions
+are independent. In (d), for $a\ne0$ the quaternion block of $aG+K$ is
+$aI_4$ of rank four, and $K_u-aI_8$ has nullity at most two by the
+factorization, so the rank is at least ten. This gives (e).
+
+For (f), let $v\in T$ be admissible. The planes $N_v$ and $\langle D,A\rangle$
+of the three-dimensional $N$ meet in some $K\ne0$, and $\rank K=4$. If (1)
+fails there is nothing to prove. Otherwise $K_P$ and $K_v$ are
+independent, since $K$ is a nonzero combination of $H_1,H_2$ and the four
+rows of $T_1$ are independent. Pass to the four-dimensional quotient
+$V/\rad K$ with its nondegenerate form. The images of $P$ and $v$ are
+independent and span a totally isotropic plane, because
+$K(P)=K(v)=B_K(P,v)=0$; in dimension four such a plane equals its own
+orthogonal. Every $x\in S$ has $K_P(x)=K_v(x)=0$, so its image lies in
+that plane, and $K|_S=0$. Hence $H_1|_S,H_2|_S$ are dependent and (3)
+fails.
+\end{proof}
+
+The argument in (f) uses only that a two-dimensional subspace of $N$
+consists of members of rank at most four (members of rank at most three
+would already violate (1)). The same argument, applied by the audit to
+the $16$ identity-frame exceptions without compression
+(Remark~\ref{rem:exceptions}), proves that they fail too.
+Proposition~\ref{prop:A5} states the argument in general: at an aligned
+frame whose restricted net contains a line with vanishing quaternion blocks
+and generic octonion rank four, no admissible root succeeds.
+
+\subsection{Recovery of the frame}\label{subsec:recovery}
+The frame arose in a targeted experiment: each of the $440$ identity-frame
+exceptions with (F1) and an everywhere degenerate octonion pencil was moved
+to twelve nearby aligned frames, and the $130$ placements selected by the
+modular filter of Table~\ref{tab:placements} were then classified exactly.
+The driver
+printed only the first ten noncompressed records and did not log its
+seed, and one placement had failed all ten sampled roots. A working note
+recorded that frame as lost after replays with $33$ seeds failed to
+reproduce the archived log.
+
+The frame has since been recovered exactly. The driver with seed $51$ and
+$M=12$ reproduces the archived log byte for byte, including the first ten
+printed records; seed $1$ does not. This was found by the independent audit
+and confirmed by a separate replay for this paper. The unresolved
+placement is row $73{,}493$ (zero-based; line $73{,}494$) of the frozen
+exception list, slot $9$ of that row, index $110$ of the $130$ captured
+placements. Its data file has SHA-256
+\texttt{ab09acf05269d71fb4728ffe7ad2380e3e70b3cd57eb6c49e19ddac44e555288}.
+Two exact computations, the audit's symbolic checker and a separate
+script in the supplement, confirm Theorem~\ref{thm:obstruction}(a)--(e)
+from the integer matrices. A third script checks at a recorded probe that
+the member $K$ of $N_v\cap\langle D,A\rangle$ has rank four, that $P$
+and the probe are $K$-isotropic and orthogonal, and that the probe lies in
+$T$. The ten probes reconstructed by the reproducing replay (the original
+output did not print this placement) lift to rational roots at which (1)
+and (2) hold and (3) fails, as (f) requires.
+
+\subsection{Theorem C on a replay of the placement experiment}
+\label{subsec:seed3}
+A replay of the placement driver of Section~\ref{subsec:recovery} with
+seed $3$, keeping every placement,
+gave $107$ noncompressed placements with (F1) and no simple-spectrum
+octonion member. The audit rebuilt all $107$ over $\Z$ and proved in
+characteristic zero: $\cB$ is finite at $71$; at the other $36$, $\cB$
+contains the line $a=8(b+c)$, and $R_2$ is finite at $22$ of them and
+equals that line at $14$. Hence Theorem~C certifies $93$ of the $107$
+placements (verified). Of the $14$ placements with $R_2$ a line, $13$
+succeeded directly in the original experiment, by ten sampled roots
+each (experimental; the replay reads these stored counts and does not
+regenerate the probes). The remaining one is a placement where $R_2$ is a
+line of full rank four, and no root succeeds there by
+Proposition~\ref{prop:A5} (proved, with the hypotheses checked exactly).
+So the population of $107$ splits as $93$ certified by Theorem~C, $13$
+observed successes outside it, and one proved obstruction. Among the
+$36$ placements outside Theorem~B, $22$ are certified by Theorem~C.
+
+\subsection{Scope}
+The obstruction is a property of this frame and of regular polar flags
+built at it. It is not an obstruction for the labeling: row $73{,}493$
+satisfies Theorem~\ref{thm:main} in both components, at other frames. In
+a targeted experiment, each of the sixteen labelings carrying the $16$
+identity-frame obstructions was moved to $12$ block-preserving and $12$
+general signed-permutation frames, $384$ sampled placements in all. At
+every one of them the audit checked over the rationals independent
+gradients, noncompression, finite $R_2$, a simple-spectrum octonion member
+and a successful root, at all $192$ block-preserving and all $192$ general
+placements. This is an experiment on these
+placements; it says nothing about every frame or every labeling.
+By Corollary~\ref{cor:A4} an unsuccessful frame with (F1) and without
+compression has $R_2$ a line, and Section~\ref{subsec:seed3} shows that
+the converse fails. Whether every such unsuccessful frame has a line of
+full rank at most four in its restricted net, as at every frame examined,
+is open.

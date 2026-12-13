@@ -1,0 +1,3 @@
+seed 51 M 12 matches original True stdout sha256 973dcd3f83a94c8f3b31765fcaf89497a81f4ca995521bced0ebca441546615a
+first printed placement at zero-based row 694
+{"tally": {"g3 false": 92, "seed rows (identity: g3, no simple-spectrum member)": 440, "ss true": 5058, "ss=False comp=False B=False X8fin=False direct=False": 1, "ss=False comp=False B=False X8fin=False direct=True": 37, "ss=False comp=False B=True X8fin=False direct=True": 17, "ss=False comp=False B=True X8fin=True direct=True": 57, "ss=False comp=True B=False X8fin=False direct=False": 16, "ss=False comp=True B=True X8fin=True direct=False": 2}}

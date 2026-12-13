@@ -1,0 +1,229 @@
+\section{The mixed quaternion--octonion family}\label{sec:family}
+Throughout this section $n=8k+4$ with $k\ge1$.
+
+\subsection{The family and its three quadrics}
+Fix real $4\times4$ matrices $L_0=I,L_1,L_2,L_3$ and real $8\times8$
+matrices $E_0=I,E_1,\dots,E_7$ such that the $L_a$ $(a\ge1)$ are skew,
+$L_a^2=-I$, $L_aL_b+L_bL_a=0$ for $a\ne b$, and likewise for the $E_b$.
+Left multiplication in the quaternions and octonions provides such
+matrices; any fixed choice will do, and the computations use one fixed
+Cayley--Dickson or Fano multiplication table. For $q\in\R^4$ and
+$u\in\R^8$ put $L(q)=\sum q_aL_a$ and $E(u)=\sum u_bE_b$. The relations give
+$L(q)L(q)^T=|q|^2I$ and $E(u)E(u)^T=|u|^2I$. With $x=(q,u)\in\R^{12}$ let
+\[
+ M(x)=\diag\bigl(L(q),\,I_k\otimes E(u)\bigr)\in\R^{n\times n},\qquad
+ A_C(x)=C\,M(x)\,C^T H\qquad(C\in O(n)).
+\]
+The number of variables is twelve for every $n$. Define three quadratic
+forms on $V=\R^{12}$:
+\[
+ F_0=|q|^2-|u|^2,\qquad
+ F_J(x)=\sum_i A_C(x)_{i,Ji}^2-n|q|^2\quad(J=D,A),
+\]
+and the base point $P=e_0+e_4$, that is $q=(1,0,0,0)$, $u=(1,0,\dots,0)$.
+Then $M(P)=I$ and $A_C(P)=H$, so $F_0(P)=F_D(P)=F_A(P)=0$. Write
+$N=N_C=\langle F_0,F_D,F_A\rangle$ for the \emph{net} and
+$N_P=\{K_P:K\in N\}\subset V^*$ for its gradient rows at $P$.
+
+\begin{lemma}\label{lem:feasible}
+If $F_0(x)=F_D(x)=F_A(x)=0$ and $q\ne0$, then $A_C(x)$ is feasible with
+$\gamma=n|q|^2$.
+\end{lemma}
+
+\begin{proof}
+With $|u|=|q|$ we have $M(x)M(x)^T=|q|^2I$, hence
+$A_C(x)A_C(x)^T=|q|^2HH^T=n|q|^2I$. The equations $F_J(x)=0$ are the two
+marked sums.
+\end{proof}
+
+For a cell $c$ let $\varphi_c(x)=A_C(x)_c^2-|q|^2$. If $X(t)$ is a curve
+of common zeros with $X(0)=P$ and $Y(t)=A_C(X(t))$, then
+$z_c(t)=nY_c(t)^2/\gamma_{Y(t)}=A_C(X)_c^2/|q(X)|^2$ is homogeneous of
+degree zero in $X$, and a direct differentiation gives
+\begin{equation}\label{eq:slope}
+ z_c'(0)=2\,(\varphi_c)_P\bigl(X'(0)\bigr),
+\end{equation}
+which depends on $X'(0)$ only modulo $P$. We call $v$ \emph{separating}
+if the $n^2$ numbers $(\varphi_c)_P(v)$ are pairwise distinct.
+
+\subsection{Regular labelings and the seven octonion directions}
+As in \cite{Div8} put $(M_J)_{ij}=H_{i,Jj}H_{j,Jj}$ and
+$\Omega_J=M_J^T-M_J$, a skew matrix, and pair skew matrices by
+$\langle K,G\rangle=\sum_{i<j}K_{ij}G_{ij}$. The labeling $(H,\sigma)$ is
+\emph{regular} if $\Omega_D$ and $\Omega_A$ are linearly independent.
+For $b=1,\dots,7$ put $U_b(C)=C\diag(0_4,I_k\otimes E_b)C^T$, a skew
+matrix. Since $A_C(P+se_{4+b})=(I+sU_b(C))H$ exactly, the computation of
+\cite[Section~1.1]{Div8} gives
+\begin{equation}\label{eq:octrow}
+ (F_J)_P(e_{4+b})=\langle U_b(C),\Omega_J\rangle,\qquad
+ (\varphi_c)_P(e_{4+b})=H_c\bigl(U_b(C)H\bigr)_c,
+\end{equation}
+while $(F_0)_P=q_0-u_0$ vanishes on these seven directions.
+
+\begin{lemma}[Reflection]\label{lem:reflection}
+Let $R$ be the reflection in one of the first four coordinates. Then
+$U_b(CR)=U_b(C)$ for $b=1,\dots,7$ and $\det(CR)=-\det C$.
+\end{lemma}
+
+\begin{proof}
+$R$ commutes with $\diag(0_4,I_k\otimes E_b)$ because it acts only on the
+zero block.
+\end{proof}
+
+\begin{theorem}[Spanning in each component]\label{thm:span12}
+Let $n=8k+4\ge12$ and let $F,G,B$ be independent real alternating forms on
+$\R^n$. In each component of $O(n)$ there are $C$ and indices
+$t=(t_1,t_2,t_3)$ with
+\[
+ T_t(C)=\det\bigl[\langle U_{t_j}(C),\Theta\rangle\bigr]_{\Theta\in\{F,G,B\},\,j}\ne0 .
+\]
+The set where all $T_t$ vanish is a proper real-algebraic subset of each
+component.
+\end{theorem}
+
+\begin{proof}
+Suppose all $T_t$ vanish on one component. By Lemma~\ref{lem:reflection}
+they vanish on all of $O(n)$, because the ordered frames
+$\{U_b(C)\}$ are the same over both components. We now follow the proof
+of \cite[Theorem~2.3]{Div8}. Its sign averaging over the $2^n$ diagonal
+sign matrices uses only multilinearity and conjugation $C\mapsto DC$; it
+does not use the block shape of the frame and isolates the perfect
+matchings of six coordinates for every $n\ge6$. The matching coefficients
+read only frame entries on edges inside six coordinates. Placing one
+octonion block on eight coordinates containing those six, with the
+published frame on that block, reproduces the fifteen published rows and
+their $15\times15$ determinant $-2$; this was recomputed inside an
+order-twelve mixed frame. The final step replaces $(F,G,B)$ by
+$(R^TFR,R^TGR,R^TBR)$ for an arbitrary $R\in O(n)$, which is available in
+either component by Lemma~\ref{lem:reflection}. Hence every matching
+coefficient vanishes on any three mutually orthogonal oriented planes, and
+\cite[Lemma~2.2]{Div8}, which concerns forms only, gives a contradiction;
+its inequalities $n+1<2n-4$ and $n-2<2n-8$ hold for $n\ge12$. Each
+component is an irreducible real algebraic variety, so the zero set is
+proper.
+\end{proof}
+
+\begin{lemma}[No forced comparison]\label{lem:nocomp}
+Let $4\mid n$, $n\ge12$. For distinct cells $c,c'$ the linear functional
+$K\mapsto H_c(KH)_c-H_{c'}(KH)_{c'}$ on skew matrices does not lie in the
+span of $\langle\cdot,\Omega_D\rangle$ and $\langle\cdot,\Omega_A\rangle$.
+\end{lemma}
+
+\begin{proof}
+This is \cite[Theorem~6.1]{Div8}, which is stated for $8\mid n$,
+$n\ge16$. Its proof uses $n$ only through the following facts: $n-4=d\sqrt n$
+with $d$ even forces $n\in\{4,16\}$, and $n=16$ fails since then $d=3$;
+$n-2>n/2$; $n/4>2$; and $n/2$ is even. All hold for $4\mid n$, $n\ge12$.
+\end{proof}
+
+\begin{corollary}[Generic frames]\label{cor:generic}
+Let $(H,\sigma)$ be regular, $n=8k+4\ge12$. In each component of $O(n)$
+the conjugators $C$ satisfying
+\begin{enumerate}[(i)]
+\item $(F_0)_P,(F_D)_P,(F_A)_P$ are linearly independent, and
+\item for every pair of cells $c\ne c'$, the functional
+$(\varphi_c-\varphi_{c'})_P$ is nonzero on $T_C=\ann N_P$,
+\end{enumerate}
+form the complement of a proper real-algebraic subset. At such $C$ the
+separating vectors form a dense open subset of the nine-dimensional
+space $T_C$. Rational orthogonal matrices are dense in each component.
+\end{corollary}
+
+\begin{proof}
+(i) Apply Theorem~\ref{thm:span12} to $\Omega_D,\Omega_A$ and any third
+form: by \eqref{eq:octrow} the $2\times7$ matrix
+$[\langle U_b,\Omega_J\rangle]$ has rank two, and $(F_0)_P$ vanishes on
+the seven octonion directions but not on $e_0$. (ii) By
+Lemma~\ref{lem:nocomp}, Theorem~\ref{thm:span12} applies to
+$\Omega_D,\Omega_A$ and the comparison form; then on the five-dimensional
+subspace of the octonion directions killed by $N_P$, which lies in $T_C$,
+the comparison is a nonzero functional. Each condition is the
+nonvanishing of a polynomial in $C$ that is not identically zero on the
+component, and finitely many hyperplanes cannot cover $T_C$. Rational
+orthogonal matrices are dense in $SO(n)$ by the Cayley transform
+$S\mapsto(I-S)(I+S)^{-1}$ of rational skew $S$, and a fixed rational
+reflection moves them to the other component.
+\end{proof}
+
+\subsection{Polar flags for three quadrics}
+Fix $C$ with (i). Then $T=T_C=\ann N_P$ has dimension nine and contains
+$P$. A \emph{root} is a vector $v\in T$; it is \emph{admissible} if some
+$G\in N$ has $G(v)\ne0$, in which case $N_v=\{K\in N:K(v)=0\}$ has
+dimension two. Given such a pivot $G$ and a basis $M_1,M_2$ completing it,
+put
+\[
+ H_i=M_i-\frac{M_i(v)}{G(v)}\,G,\qquad
+ T_1=\bigl[(H_1)_P;\,(H_2)_P;\,(H_1)_v;\,(H_2)_v\bigr],\qquad S=\ker T_1 .
+\]
+$H_1,H_2$ form a basis of $N_v$.
+
+\begin{definition}\label{def:flag}
+A \emph{successful (regular full) flag} continuing $(v,G)$ consists of
+$w\in S$ and a pivot $G_1=a_1H_1+a_2H_2$ such that, with
+$h_i=H_i(w)$ and $J=h_2H_1-h_1H_2$,
+\begin{enumerate}[(a)]
+\item $\rank T_1=4$;
+\item $G_P(w)\ne0$ and $(h_1,h_2)\ne(0,0)$, with $a_1h_1+a_2h_2\ne0$;
+\item the five rows $(H_1)_P,(H_2)_P,J_v,J_w,(G_1)_v$ are independent.
+\end{enumerate}
+A root is \emph{successful} if some pivot and some such continuation
+exist.
+\end{definition}
+
+These are the conditions of \cite[Section~2]{RJ} for $r=3$: independent
+current differentials, nonzero pivot values, transversality to the
+preceding pivot and the nonzero leaf pairing. Condition~(c) says that
+the leaf quadric $J$ is regular at $w$ on
+$W_2=\ker(H_1)_P\cap\ker(H_2)_P\cap\ker J_v$ and that $(G_1)_v$ is
+nonzero on its tangent; then $u\in W_2$ with $J_w(u)=1$ and
+$z\in W_2\cap\ker J_w$ with $(G_1)_v(z)=1$ are found by two linear solves.
+
+\begin{lemma}[Polar step {\cite[Lemma~2]{RJ}}]\label{lem:polar}
+Let $E$ be a space of quadratic forms vanishing at $P$, $v\in\ann E_P$,
+$G\in E$ with $G(v)\ne0$, $E'=\{K\in E:K(v)=0\}$ and
+$W'=\bigcap_{K\in E'}\ker K_P$. If $D(s)=C(s)/d(s)$ is a rational curve in
+$W'$, regular at $0$, annihilated by $E'$, with $D(0)=v$ and
+$G_P(D'(0))\ne0$, then
+\[
+ X(s)=G(C)\,P-2B_G(P,C)\,C
+\]
+is annihilated by $E$, has $X(0)=d(0)^2G(v)P$, and
+$X'(0)\equiv-2d(0)^2G_P(D'(0))\,v\pmod P$. Its degree is at most twice
+the common degree of $D$.
+\end{lemma}
+
+\begin{proof}
+For $K\in E'$, $K(X)=G(C)^2K(P)-4G(C)B_G(P,C)K_P(C)+4B_G(P,C)^2K(C)=0$,
+and $G(X)=-4G(C)B_G(P,C)^2+4B_G(P,C)^2G(C)=0$. At $s=0$ we have
+$B_G(P,v)=0$ because $v\in\ann E_P$. Differentiating gives the last
+formula.
+\end{proof}
+
+The leaf is the one-quadric case: if $J(w)=0$ and $J_w(u)\ne0$, then
+$\pi(w+sy)$ with $e=2J_w(u)u-J(u)w$ and $\pi(y)=y-J(y)e/(2B_J(y,e))$ has
+common degree two and derivative $y$ \cite[(1)]{RJ}.
+
+\begin{proposition}\label{prop:curve}
+Let $C$ be rational with (i), and let $v\in T$ be rational with a
+successful flag. Then there is $X(t)\in\Q[t]^{12}$ of degree at most eight
+with $F_0(X)=F_D(X)=F_A(X)=0$ identically, $X(0)$ a nonzero multiple of
+$P$, and $X'(0)\equiv v\pmod P$. If $v$ is separating, the matrix
+$A_C(X(t))$ satisfies Theorem~\ref{thm:main}(b) for this $C$.
+\end{proposition}
+
+\begin{proof}
+By Criterion~\ref{crit:three} below and its proof, the continuation may be
+chosen rational. Apply the leaf on $W_2$ at $w$ (degree two), then
+Lemma~\ref{lem:polar} at level one (point $v$, pivot $G_1$, system
+$\langle H_1,H_2\rangle$ on $\ker(H_1)_P\cap\ker(H_2)_P$; degree four),
+then at level zero (point $P$, pivot $G$; degree eight). The derivative
+factors are nonzero by (b) and (c), so a rational constant change of
+parameter gives $X'(0)\equiv v$; replacing $X$ by $-X$ if necessary,
+which changes no quadric, makes $X(0)$ a positive multiple of $P$. The last claim is \eqref{eq:slope} and
+Lemma~\ref{lem:feasible}; $|q(X(t))|>0$ near $0$, and feasibility at
+other $t$ with $q\ne0$ is the same identity.
+\end{proof}
+
+The rank condition (R) of \cite{RJ} is used there only to prove that
+successful flags exist. Here existence is certified root by root, so (R)
+is not a hypothesis of any result in this paper.

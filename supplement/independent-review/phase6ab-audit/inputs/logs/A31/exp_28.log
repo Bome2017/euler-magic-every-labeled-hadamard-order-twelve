@@ -1,0 +1,1 @@
+{"seed": 2, "n": 28, "labelings": 8, "aligned_per_labeling": 4, "time": 1, "tally": {"labelings": 8, "aligned frames tested": 32, "aligned frames certified": 32, "identity frame certified": 8, "labelings with a certified aligned frame": 8, "failed aligned frames": 0, "failed aligned frames fixed by one block perturbation": 0}}

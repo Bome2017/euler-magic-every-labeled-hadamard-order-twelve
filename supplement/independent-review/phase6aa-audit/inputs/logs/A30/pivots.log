@@ -1,0 +1,16 @@
+chart (3, 12) pivots [0, 1, 2] pivot minor mod p 4
+v tangent verified [94, 5, 70]
+chart (4, 12) pivots [0, 1, 2, 3] pivot minor mod p 15
+root transverse, child eval 43 98 56
+rank tests 3 4 5
+distinct derivatives 144 nonzero pivot tests 91 9
+C entries all p-integral: True
+det(I+K) mod p 1
+G0(v) mod p 94 G1(w) mod p 98
+W2 pivots [0, 1, 2] pivot minor mod p 30
+T2 pivots [0, 1, 2, 3] pivot minor mod p 3
+T2+G1v pivots [0, 1, 2, 3, 5] pivot minor mod p 27
+s p-integral True u p-integral True
+B_G0(e,w) mod p 43
+H1(w),H2(w) mod p 98 56
+v reduces to vmod True w reduces to wmod True

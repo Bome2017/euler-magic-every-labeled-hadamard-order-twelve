@@ -1,0 +1,2 @@
+PASS scalarB stdout 3690de66baf55d7a18baee5422cd08e3334c05e5bd34c3441f075ef138e42586
+stages [('ok', 100)]

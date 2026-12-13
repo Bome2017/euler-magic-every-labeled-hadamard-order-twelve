@@ -1,0 +1,3 @@
+{"seed": 21, "n": 12, "labelings": 300, "p": 101, "tally": {"aligned | G(v) | child search none": 9, "aligned | ok | child search found": 891, "random | G(v) | child search none": 11, "random | ok | child search found": 889}}
+{"seed": 22, "n": 20, "labelings": 100, "p": 101, "tally": {"aligned | G(v) | child search none": 3, "aligned | ok | child search found": 297, "random | ok | child search found": 300}}
+{"seed": 23, "n": 12, "labelings": 200, "p": 7, "tally": {"aligned | G(v) | child search none": 109, "aligned | ok | child search found": 491, "random | G(v) | child search none": 90, "random | ok | child search found": 510}}

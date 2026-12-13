@@ -1,0 +1,2 @@
+PASS negC lines 1 stdout sha256 5ae559a70253608f47f7d9933ac1785b44937edef357425e031775167fd36889
+{"tally": {"ident comp=False R2fin=False direct=False": 16, "ident compressed (C never applies)": 2456, "ident g3 false": 124312}}

@@ -1,0 +1,32 @@
+# From the finite root tests to a theorem at order 12
+
+**Statement verified independently.** Fix any sign Hadamard matrix $H$ of order 12 in its given labeling, with marks the identity and a fixed-point-free involution $\sigma$. The two skew marking gradients are independent. In each of the two real determinant components there exists a rational orthogonal conjugator giving a successful regular polar flag. In each component one can also choose a rational conjugator and a rational parametrized matrix through $H$ of common numerator and denominator degree at most eight, satisfying both marked identities and the scalar Gram identity, whose cell-square derivatives at the center are all distinct. Hence that labeling admits near-flat proper integer Euler magic matrices with a positive linear separation floor for every sufficiently small prescribed window.
+
+The conjugator used for separation may differ from the integral witness of flag existence. The statement is an existence proof with a finite exhaustive component. It does not list a separating curve for each labeling.
+
+## Dependencies and orientation
+
+1. The [replayed classification](../group/README.md) and [mixed-family transport](../census/README.md) give a cover by five lists of $12!$ column permutations. Signs and simultaneous relabelings preserve the flag data and may exchange determinant components.
+2. The [root test](criterion.md) gives a regular full flag from three certified conditions on the tangent and pivot. The [independent census](../census/summary.log) proves each reduced input regular and passes this test in the two determinant components separately. All frames used for this finite stage are integral signed permutations, with marked quadrics having the common center exactly. The test gives a flag over $\mathbb Q$ by unit-minor lifting. In particular there is no inference that checking a few points of a geometric pencil proves its minimum rank.
+3. The source [ex12flag.c](../inputs/scripts/A30/ex12flag.c) exits the frame loop after one success. Its original conclusion is **at least one** determinant component for each reduced pair, assuming the reported execution. Positive and negative examples in the aggregate cannot prove both for any specified pair. The reflection negating a quaternion coordinate centralizes the seven octonion generators. It need not preserve the full twelve-variable pencil. Thus the stronger phrase in §6 needs the separate two-component check above. The mixed-family restrictions on the octonion coordinates give one way of doing that check, with separate full-frame tests where they are inconclusive.
+4. The earlier mixed spanning and comparison proof (private research repository, commit `71952e7`, `phase6y-audit/proofs/mixed.md`) applies to each regular labeling here. The two mark rows restricted to the seven supported generators are generically independent. Every pairwise comparison cuts a proper hyperplane in their kernel for generic conjugators in each component. The norm differential is independent of these two rows, since it vanishes on the seven directions and is nonzero in the two real coordinates. Consequently, on a dense open in each component all three gradients are independent and each pair comparison is nonzero as a functional on the full nine-dimensional tangent.
+5. The first-order chart proof (private research repository, commit `77204dd`, `first-order-audit/proofs/first-order.md`) applies at any successful regular flag. In a fixed maximal-minor chart, root tangent free coordinates vary, while later choices retain their free coordinates in moving bases. Pivots and transverse pairings stay nonzero on a neighborhood. In particular fix the original free root coordinates in that chart. There is an open neighborhood of that frame in which every tangent fiber contains a nonempty successful open. This is a relative statement and does not require the original ambient velocity to stay tangent at nearby frames.
+
+## Combining the open conditions
+
+In a given component, take the flag neighborhood from step 5. It meets the dense open of step 4. Rational orthogonal matrices are dense in each real component by the rational Cayley chart and a fixed rational reflection. Choose a rational frame in the intersection. In its rational vector space of center tangents, the successful open meets the complement of the finitely many comparison hyperplanes. Take a rational tangent there. The chart reconstructs a rational flag, without appealing to the existence of rational points on a general auxiliary variety. Equivalently one can work on a locally trivial open of the tangent bundle. This proves Proposition 32.2 for the component in which a flag has been established.
+
+The leaf has common degree at most two, and each polar ascent doubles the bound. For the numerator $C$ of a child curve, the parent numerator and denominator are
+\[
+ G(C)P-2B_G(P,C)C,\qquad G(C).
+\]
+The denominator is nonzero at zero. Each transverse residual speed is nonzero, so a rational constant change of parameter gives the original prescribed derivative. The common bound is eight after two ascents, and the linear matrix map preserves it. The proof uses the [published first-order formulas](https://github.com/Bome2017/rational-jets-polar-descent/blob/853961fcc6797945e058ff76ce7189217c19a618/manuscript/descent.tex), independently checked in the previous audit. Neither condition (R), Lemma 32.4 nor any higher-jet recurrence is a dependency of this finite theorem.
+
+## Prescribed windows
+
+Write $\gamma(t)=12\|q(t)\|^2$ for the Gram scalar and $z_c(t)=12Y_c(t)^2/\gamma(t)$ for a cell. At zero all $z_c=1$. Differentiation subtracts the same term from each raw square slope, preserving distinctness. Thus $A=\max |z_c'(0)|$ and $D=\min_{c\ne d}|z_c'(0)-z_d'(0)|$ are positive. On a sufficiently small positive interval all entries and denominators stay nonzero and the Gram scalar is positive. Taylor expansion gives
+\[
+ F=\max |z_c-1|<2At,\qquad
+ \Delta=\min_{c\ne d}|z_c-z_d|/12>Dt/24 .
+\]
+For each sufficiently small $\varepsilon>0$, take a rational $t$ strictly between $\varepsilon/(3A)$ and $\varepsilon/(2A)$. Clearing by a positive common denominator preserves both ratios, and gives $F<\varepsilon$ and $\Delta>D\varepsilon/(72A)$. The normalized matrix tends to $H$ in its given labeling. No effective height bound, explicit common tolerance or uniform numerical floor is certified. No conclusion about flag coverage for higher orders follows.

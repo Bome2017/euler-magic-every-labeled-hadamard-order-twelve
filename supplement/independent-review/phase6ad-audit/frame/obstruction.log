@@ -1,0 +1,6 @@
+PASS original frame and exact matrices, independent gradients and restrictions
+K/8 bilinear matrix Matrix([[b, b - c, 0], [0, c, -b], [-c, 0, -b + c]])
+determinant zero, complementary witnesses -b^2, c^2
+rank 4 on the line, restriction rank 2, octonion trace zero
+PASS characteristic polynomial of the octonion block divided by four
+PASS 10 rational lifts individually, four-row rank 4, five-row rank 5, child span dimension 1

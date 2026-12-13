@@ -1,0 +1,15 @@
+PASS explicit Paley I representative and full sign Gram
+Increasing extension counts [1, 82, 1296, 5616, 9072, 9072, 6048, 2592, 648, 72]
+PASS 72 unordered completions, one orbit of 432 cell permutations, each repeated 6 times
+Dephased ordered matrices 2414168064000 labeled sign matrices 20251509535014912000
+Full signed stabilizer 190080, row-image upper bound 95040
+Generator file SHA-256 cbdd9e3a11b6a732608f2538c305b8f6c9a0cea88cd2587fd55b2d258cc1b4be
+PASS 2 exact monomial generators, 95040 distinct row permutations and normalized lifts
+PASS 190080 closure transitions, corrupted sign rejected
+Orbit 0 size 5940 stabilizer 16
+Orbit 1 size 1584 stabilizer 60
+Orbit 2 size 1980 stabilizer 48
+Orbit 3 size 495 stabilizer 192
+Orbit 4 size 396 stabilizer 240
+PASS disjoint exact cover of all 10395 fixed-point-free involutions
+Reduced pairs before any residual symmetry 2395008000

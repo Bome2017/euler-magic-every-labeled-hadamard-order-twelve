@@ -1,0 +1,36 @@
+{"row": 1237, "comp": false, "gcd3": "2", "gcd5": "a - 8*b - 8*c", "generic_restricted_rank": 8, "direct": 10}
+{"row": 19081, "comp": false, "gcd3": "1", "gcd5": "a - 8*b - 8*c", "generic_restricted_rank": 8, "direct": 10}
+{"row": 21307, "comp": false, "gcd3": "1", "gcd5": "2*(a - 8*b - 8*c)", "generic_restricted_rank": 8, "direct": 10}
+{"row": 28955, "comp": false, "gcd3": "a - 8*b - 8*c", "gcd5": "(a - 8*b - 8*c)**3", "generic_restricted_rank": 8, "direct": 10}
+{"row": 28989, "comp": false, "gcd3": "a - 8*b - 8*c", "gcd5": "(a - 8*b - 8*c)**3", "generic_restricted_rank": 8, "direct": 10}
+{"row": 30089, "comp": false, "gcd3": "2", "gcd5": "(a - 8*b - 8*c)**2", "generic_restricted_rank": 8, "direct": 10}
+{"row": 31772, "comp": false, "gcd3": "1", "gcd5": "a - 8*b - 8*c", "generic_restricted_rank": 8, "direct": 10}
+{"row": 42235, "comp": false, "gcd3": "a - 8*b - 8*c", "gcd5": "(a - 8*b - 8*c)**3", "generic_restricted_rank": 8, "direct": 10}
+{"row": 42302, "comp": false, "gcd3": "a - 8*b - 8*c", "gcd5": "(a - 8*b - 8*c)**3", "generic_restricted_rank": 8, "direct": 10}
+{"row": 44328, "comp": false, "gcd3": "1", "gcd5": "a - 8*b - 8*c", "generic_restricted_rank": 8, "direct": 10}
+{"row": 44331, "comp": false, "gcd3": "a - 8*b - 8*c", "gcd5": "2*(a - 8*b - 8*c)**3", "generic_restricted_rank": 8, "direct": 10}
+{"row": 56246, "comp": false, "gcd3": "a - 8*b - 8*c", "gcd5": "(a - 8*b - 8*c)**3", "generic_restricted_rank": 8, "direct": 10}
+{"row": 56336, "comp": false, "gcd3": "1", "gcd5": "a - 8*b - 8*c", "generic_restricted_rank": 8, "direct": 10}
+{"row": 56337, "comp": false, "gcd3": "a - 8*b - 8*c", "gcd5": "(a - 8*b - 8*c)**3", "generic_restricted_rank": 8, "direct": 10}
+{"row": 56871, "comp": false, "gcd3": "a - 8*b - 8*c", "gcd5": "(a - 8*b - 8*c)**3", "generic_restricted_rank": 8, "direct": 10}
+{"row": 62317, "comp": false, "gcd3": "2", "gcd5": "(a - 8*b - 8*c)**2", "generic_restricted_rank": 8, "direct": 10}
+{"row": 62317, "comp": false, "gcd3": "1", "gcd5": "(a - 8*b - 8*c)**2", "generic_restricted_rank": 8, "direct": 10}
+{"row": 63006, "comp": false, "gcd3": "1", "gcd5": "a - 8*b - 8*c", "generic_restricted_rank": 8, "direct": 10}
+{"row": 63016, "comp": false, "gcd3": "2", "gcd5": "2*(a - 8*b - 8*c)**2", "generic_restricted_rank": 8, "direct": 10}
+{"row": 65050, "comp": false, "gcd3": "4", "gcd5": "a - 8*b - 8*c", "generic_restricted_rank": 8, "direct": 10}
+{"row": 65057, "comp": false, "gcd3": "1", "gcd5": "a - 8*b - 8*c", "generic_restricted_rank": 8, "direct": 10}
+{"row": 65137, "comp": false, "gcd3": "4", "gcd5": "a - 8*b - 8*c", "generic_restricted_rank": 8, "direct": 10}
+{"row": 65752, "comp": false, "gcd3": "1", "gcd5": "a - 8*b - 8*c", "generic_restricted_rank": 8, "direct": 10}
+{"row": 66385, "comp": false, "gcd3": "a - 8*b - 8*c", "gcd5": "(a - 8*b - 8*c)**3", "generic_restricted_rank": 8, "direct": 10}
+{"row": 66393, "comp": false, "gcd3": "2", "gcd5": "a - 8*b - 8*c", "generic_restricted_rank": 8, "direct": 10}
+{"row": 66395, "comp": false, "gcd3": "16", "gcd5": "(a - 8*b - 8*c)**2", "generic_restricted_rank": 8, "direct": 10}
+{"row": 68350, "comp": false, "gcd3": "a - 8*b - 8*c", "gcd5": "(a - 8*b - 8*c)**3", "generic_restricted_rank": 8, "direct": 10}
+{"row": 78788, "comp": false, "gcd3": "a - 8*b - 8*c", "gcd5": "2*(a - 8*b - 8*c)**3", "generic_restricted_rank": 8, "direct": 0}
+{"row": 88758, "comp": false, "gcd3": "a - 8*b - 8*c", "gcd5": "(a - 8*b - 8*c)**3", "generic_restricted_rank": 8, "direct": 10}
+{"row": 97102, "comp": false, "gcd3": "a - 8*b - 8*c", "gcd5": "(a - 8*b - 8*c)**3", "generic_restricted_rank": 8, "direct": 10}
+{"row": 97102, "comp": false, "gcd3": "a - 8*b - 8*c", "gcd5": "(a - 8*b - 8*c)**3", "generic_restricted_rank": 8, "direct": 10}
+{"row": 97102, "comp": false, "gcd3": "1", "gcd5": "(a - 8*b - 8*c)**2", "generic_restricted_rank": 8, "direct": 10}
+{"row": 100475, "comp": false, "gcd3": "1", "gcd5": "(a - 8*b - 8*c)**2", "generic_restricted_rank": 8, "direct": 10}
+{"row": 106351, "comp": false, "gcd3": "1", "gcd5": "a - 8*b - 8*c", "generic_restricted_rank": 8, "direct": 10}
+{"row": 106351, "comp": false, "gcd3": "1", "gcd5": "a - 8*b - 8*c", "generic_restricted_rank": 8, "direct": 10}
+{"row": 106376, "comp": false, "gcd3": "4", "gcd5": "(a - 8*b - 8*c)**2", "generic_restricted_rank": 8, "direct": 10}

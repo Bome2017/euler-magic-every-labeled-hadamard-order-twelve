@@ -1,0 +1,10 @@
+PASS logs: 60 distinct jobs, all total and outcome counts; verification batches sum to 150783
+stride slots 24000 logged implicit identity rows by subtraction 23999
+PASS seven parser controls including truncation, frame validity, residue range and stride
+PASS 120 stored prefixes. Parsed identity / fallback: 6000 6000
+canonical stream SHA-256 d9f4c0f2443c43a110b36284eb64528351ed02f99088687611874dff5fbb041c
+PASS pinned example at sigma 2, first 7, both identity mark rows equal -8 times norm row
+PASS 12000 exact polar flags and ambient regularity checks modulo 1000003
+implicit identity 6000 explicit positive 3014 explicit negative 2986
+identity-frame gradient ranks among explicit fallbacks (0,1,2,3): 0 1 5724 275
+PASS negative controls: singular basis, bad tangent, zero child pivot and missing transversality

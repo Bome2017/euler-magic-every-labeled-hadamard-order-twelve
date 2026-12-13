@@ -1,0 +1,104 @@
+\section{Results pending independent review}\label{app:conditional}
+\emph{Status.} The statements in this appendix are proved in a working
+note of the research archive, and their exact checks pass. Their
+independent review (audit items 142--148) was not complete when this
+manuscript was prepared. No result in the main text depends on them. If
+the review does not confirm a statement, it will be removed rather than
+repaired by new research.
+
+Assume (F1) and noncompression, and put
+$R_2=\{[K]\in\PP(N):\rank\Kb\le2\}$.
+
+\begin{lemma}\label{lem:A1}
+$R_2$ is finite or a projective line.
+\end{lemma}
+
+\begin{proof}
+$R_2$ is closed. If it contains three noncollinear points, they span the
+restricted net, so every member has rank at most six; by
+\eqref{eq:F0rank} each of the three has rank exactly two and their image
+spaces are independent. In adapted coordinates a combination is block
+diagonal with nondegenerate $2\times2$ blocks, of rank twice the number of
+nonzero coefficients, so $R_2$ consists of the three points. Otherwise
+$R_2$ lies in a line, and a closed infinite subset of a line is the line.
+\end{proof}
+
+\begin{lemma}\label{lem:A2}
+$R_2\subseteq\cB$.
+\end{lemma}
+
+\begin{proof}
+$T$ has codimension three, so $\rank K\le\rank(K|_T)+6=\rank\Kb+6\le8$.
+\end{proof}
+
+\begin{theorem}[Theorem C]\label{thm:C}
+If (F1) holds, the frame is not compressed and $R_2$ is finite, then
+successful roots form a dense open subset of $\PP(U)$; at a rational
+frame there is a rational one.
+\end{theorem}
+
+\begin{proof}[Proof (pending review)]
+Let $Z_1$ be the proper closed set off which (1) and (2) hold
+(Theorem~A). Let $v$ be a real root outside $Z_1$ at which (3) fails. The
+pivot, $H_1,H_2$ and $S$ are real, so a nonzero real
+$K=\alpha H_1+\beta H_2$ vanishes on $S$. As in Theorem~B, $K(v)=0$ and
+$\Kb$ vanishes on the six-dimensional $A_v=(S\cap T)/\langle P\rangle$, so
+$r=\rank\Kb\le4$, and $\Kb\ne0$.
+
+If $r\le2$, then $[K]\in R_2$, a finite set, and $\bar v\in Z(\Kb)$.
+
+If $r\in\{3,4\}$, a totally isotropic subspace for $\Kb$ has dimension at
+most $(8-r)+\lfloor r/2\rfloor=6$, and a maximal one contains
+$D=\rad\Kb$; so $D\subseteq A_v$ and $\dim D\ge4$. Since $(F_0)_P\in N_P$,
+$U$ embeds isometrically for $\overline{F_0}$ in $P^\perp/\langle P\rangle$,
+which has signature $(3,7)$, so real $\overline{F_0}$-isotropic subspaces
+have dimension at most three and some real $d\in D$ has
+$\overline{F_0}(d)\ne0$. Complete $K,F_0$ by $L\in\{F_0,F_D,F_A\}$. Then
+$M=F_0(v)L-L(v)F_0\in N_v$, and polar rows at $v$ of members of $N_v$
+vanish on $S\cap T$, so
+\[
+ C_d(\bar v)=\overline{F_0}(\bar v)B_{\overline L}(\bar v,d)
+ -\overline L(\bar v)B_{\overline{F_0}}(\bar v,d)=0 .
+\]
+$C_d$ does not vanish identically on the irreducible six-dimensional
+quadric $Z(\Kb)$: otherwise the ratio $\overline L/\overline{F_0}$ would
+be constant along the lines $\bar v+td$, $d\in\ker\Kb$, inside
+$Z(\Kb)$, which with $\overline{F_0}(d)\ne0$ gives
+$\overline L-\lambda\overline{F_0}=\mu\Kb$, a dependence excluded by
+noncompression. So the fibre $Z(\Kb)\cap Z(C_d)$ has dimension at most
+five. The locus $\{\rank\Kb\le4\}$ misses $[F_0]$, so its real points have
+dimension at most one, and the real incidence of such $[K]$ with their
+fibres has dimension at most six.
+
+The set $\mathrm{Bad}$ of unsuccessful roots is Zariski closed and defined
+over $\Q$ at a rational frame. Its real points lie in a union of sets of
+real dimension at most six, so it is not all of $\PP^7$; rational points
+outside it exist by density.
+\end{proof}
+
+\begin{corollary}\label{cor:A4}
+Under (F1) and noncompression, if no root succeeds then $R_2$ is a
+projective line. Finiteness of $R_2$ is open on frames with (F1), so
+Conjecture~\ref{conj:higher} could be weakened to finiteness of $R_2$.
+\end{corollary}
+
+\begin{proposition}\label{prop:A5}
+At an aligned frame suppose the restricted net contains a line $L$ with
+$K_q\equiv0$ on $L$ and $\rank K_u=4$ generically on $L$. If at one root
+$v$ the member $K\in L\cap N_v$ has $\rank K_u=4$ and $K_ue$,
+$K_uv_u$ independent, where $e$ and $v_u$ are the octonion components of
+$P$ and $v$, then no root succeeds.
+\end{proposition}
+
+\begin{proof}[Proof (pending review)]
+At such a root the argument of Theorem~\ref{thm:obstruction}(f) applies
+to $K$, so (3) fails. The two witness conditions are open in $v$ and
+failure of success is closed, so failure holds at every root.
+\end{proof}
+
+The exact witness of Proposition~\ref{prop:A5} holds at the frame of
+Section~\ref{sec:obstruction}, where it is superseded by
+Theorem~\ref{thm:obstruction}, and at fifteen further aligned frames found
+in seed replays. At every frame examined where $R_2$ was not certified
+finite, $R_2$ was the line $a=8(b+c)$ and both quaternion blocks were
+scalar (experimental).

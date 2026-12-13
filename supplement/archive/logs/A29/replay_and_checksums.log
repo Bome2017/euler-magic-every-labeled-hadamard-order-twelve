@@ -1,0 +1,6 @@
+# replay of San's archive mixed_checks.py (81a07fb) in a copy; regenerated JSON compared with the archived one
+mixed_certificates.json: regenerated == archived
+src/Math_Quantum_Review_2026-12-12: SHA256SUMS OK
+src/Math_Transfer_Certificates: SHA256SUMS OK
+3
+src/Math_Quantum_Review_2026-12-12/quantum: SHA256SUMS OK

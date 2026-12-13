@@ -1,0 +1,2 @@
+PASS scalarC lines 1 stdout sha256 2175c29a5d070aace1b1116fb3f0cd837d525692ad46c3bf4337578340398ba4
+{"tally": {"scalar comp=False R2fin=True direct=True": 5}}

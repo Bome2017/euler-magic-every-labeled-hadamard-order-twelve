@@ -1,0 +1,10 @@
+12 t33 frames, uncertified 12000 12 block pooled, total, F3 384 400 275
+20 t33 frames, uncertified 12000 4 block pooled, total, F3 386 400 396
+28 t33 frames, uncertified 2000 1 block pooled, total, F3 156 160 160
+44 t33 frames, uncertified 300 0 block pooled, total, F3 59 60 60
+12 dg dependent, scalar 248 3 separate sc sample, certified 5 3
+20_0 dg dependent, scalar 612 3 separate sc sample, certified 8 8
+20_1 dg dependent, scalar 617 11 separate sc sample, certified 5 5
+logged order-20 first-frame successes 80000, hardness successes 160000
+order-12 control, 3 gradient failures in 2 labeling records
+orders 20/28/36/44 exp2 C1 misses 8/1/0/1, direct successes 30 of 30 per logged frame

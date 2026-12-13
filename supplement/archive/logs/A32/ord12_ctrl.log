@@ -1,0 +1,3 @@
+{"seed": 23, "n": 12, "base": 0, "labelings": 20000, "tally": {"det +1 first frame: gradient": 1, "det +1 first frame: success": 19999, "det +1 success within 8 frames": 20000, "det -1 first frame: gradient": 2, "det -1 first frame: success": 19998, "det -1 success within 8 frames": 20000}}
+[1158, {"1": ["success"], "-1": ["gradient", "success"]}]
+[4578, {"1": ["gradient", "success"], "-1": ["gradient", "success"]}]

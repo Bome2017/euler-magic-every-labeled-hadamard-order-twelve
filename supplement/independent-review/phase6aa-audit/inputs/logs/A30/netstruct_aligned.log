@@ -1,0 +1,3 @@
+{"seed": 31, "n": 12, "N": 60, "mode": "aligned", "small_p": 31, "tally": {"FA_q_scalar": 0, "FD_q_scalar": 0, "b_fail_frames": 0, "crit3 ok": 240, "grad_rank=3": 60, "min_rank=10": 47, "min_rank=11": 11, "min_rank=8": 1, "min_rank=9": 1, "q_u_coupled": 0}, "exceptions": []}
+{"seed": 32, "n": 20, "N": 30, "mode": "aligned", "small_p": 31, "tally": {"FA_q_scalar": 0, "FD_q_scalar": 0, "b_fail_frames": 0, "crit3 ok": 120, "grad_rank=3": 30, "min_rank=10": 25, "min_rank=11": 5, "q_u_coupled": 0}, "exceptions": []}
+{"seed": 33, "n": 28, "N": 15, "mode": "aligned", "small_p": 23, "tally": {"FA_q_scalar": 0, "FD_q_scalar": 0, "b_fail_frames": 0, "crit3 ok": 60, "grad_rank=3": 15, "min_rank=10": 7, "min_rank=11": 7, "min_rank=9": 1, "q_u_coupled": 0}, "exceptions": []}

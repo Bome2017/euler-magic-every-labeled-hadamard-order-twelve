@@ -1,0 +1,20 @@
+p 8191 sigma 0 oct families 19946616 positive/negative changes 55800 56220
+p 8191 sigma 1 oct families 19953382 positive/negative changes 16648 17652
+p 8191 sigma 2 oct families 19953502 positive/negative changes 15968 16340
+p 8191 sigma 3 oct families 19952890 positive/negative changes 22392 21796
+p 8191 sigma 4 oct families 19953572 positive/negative changes 15976 15652
+p 8191 regular 2395008000 eight-coordinate suffice 2394239088
+tail requests 99792000 cache hits 117093 computed 99674907 slot replacements 99347227
+det 1 ok=2394881216 extras=126784 failed=0 maximum=2 reused=297690 checks=471222
+det -1 ok=2394880340 extras=127660 failed=0 maximum=2 reused=296266 checks=472646
+p 10007 sigma 0 oct families 19946616 positive/negative changes 55800 56220
+p 10007 sigma 1 oct families 19953382 positive/negative changes 16648 17652
+p 10007 sigma 2 oct families 19953502 positive/negative changes 15968 16340
+p 10007 sigma 3 oct families 19952890 positive/negative changes 22392 21796
+p 10007 sigma 4 oct families 19953572 positive/negative changes 15976 15652
+p 10007 regular 2395008000 eight-coordinate suffice 2394239088
+tail requests 99792000 cache hits 0 computed 99792000 slot replacements 0
+det 1 ok=2394881216 extras=126784 failed=0 maximum=2 reused=0 checks=768912
+det -1 ok=2394880340 extras=127660 failed=0 maximum=2 reused=0 checks=768912
+one stride slot requires a new frame (0, 6, 31600000)
+PASS exact first 100 positions, 120 files; predicted stride-only, fallback, union 23999 126784 150783

@@ -1,0 +1,129 @@
+\section{The root criterion, lifting and the projective reduction}\label{sec:roots}
+Fix $n=8k+4\ge12$, a conjugator $C$ with Corollary~\ref{cor:generic}(i),
+and the notation of Definition~\ref{def:flag}.
+
+\subsection{Three conditions}
+\begin{criterion}\label{crit:three}
+Let $v\in T$ be admissible with pivot $G$. A successful flag continuing
+$(v,G)$ exists if and only if
+\begin{enumerate}[(1)]
+\item $\rank T_1=4$;
+\item $G_P|_S\ne0$;
+\item $H_1|_S$ and $H_2|_S$ are linearly independent quadratic forms.
+\end{enumerate}
+This holds over $\Q$, over $\R$, and over $\F_p$ for every prime $p>6$.
+\end{criterion}
+
+\begin{proof}
+Conditions (1) and (2) are necessary: (1) is Definition~\ref{def:flag}(a),
+and $w\in S$ with $G_P(w)\ne0$ needs (2). Given $w$ as in (b) and $G_1$,
+the pair $J,G_1$ is a basis of $N_v$ because the change of basis has
+determinant $a_1h_1+a_2h_2\ne0$. Hence the rows of $T_1$ together with
+$J_w$ span the same space as the five rows of (c), and under (1) condition
+(c) is equivalent to $J_w|_S\ne0$.
+
+\emph{Necessity of (3).} If $f=H_1|_S$ and $g=H_2|_S$ are dependent, then
+for every $w\in S$ the form $g(w)f-f(w)g$ vanishes on $S$, so $J_w|_S=0$.
+
+\emph{Sufficiency.} Assume (1)--(3). On $S$, in linear coordinates, put
+$\Omega=f\,dg-g\,df$. Write $f=ha$, $g=hb$ with $h$ a homogeneous gcd and
+$a,b$ coprime of common degree $d\le2$. If $\Omega=0$ then
+$a\,\partial_ib=b\,\partial_ia$ for all $i$, so $a\mid\partial_ia$, which
+forces $\partial_ia=0$; Euler's identity gives $d\,a=0$, so $d=0$ in
+characteristic zero or odd characteristic, contradicting (3). Take a
+nonzero component $\Omega_i$. The polynomial
+$\Phi=\Omega_i\cdot f\cdot(G_P|_S)$ is nonzero of degree six. At any
+$w\in S$ with $\Phi(w)\ne0$ we have $G_P(w)\ne0$, $h_1=f(w)\ne0$, and,
+with $h_i$ frozen in $J$, $2J_w|_S=-\Omega(w)\ne0$. Choose $G_1=H_1$.
+Over an infinite field such $w$ exist; over $\F_p$ at least a fraction
+$1-6/p$ of $S$ works by the Schwartz--Zippel bound.
+\end{proof}
+
+The criterion imposes no rank hypothesis on the net. It replaces the
+search for a child tangent by three linear-algebra checks on $S$.
+
+\subsection{From a modular certificate to a rational flag}
+\begin{lemma}\label{lem:lift}
+Let $p>6$ be prime and $C$ a rational orthogonal matrix with $p$-integral
+entries. If the reductions modulo $p$ of $F_0,F_D,F_A$ have independent
+gradients at $P$ and a root $\bar v$ satisfying (1)--(3) over $\F_p$, then
+the rational forms have a rational root $v$ reducing to $\bar v$ that
+satisfies (1)--(3) over $\Q$, and hence a rational successful flag.
+\end{lemma}
+
+\begin{proof}
+The gradient rows at $P$ are $p$-integral with a maximal minor that is a
+unit modulo $p$. Solving the three tangent equations in the corresponding
+chart, with the free coordinates of $\bar v$ lifted to integers, gives a
+$p$-integral $v\in T$ reducing to $\bar v$. Then $G(v)$ reduces to
+$G(\bar v)\ne0$, so $H_1,H_2$ are $p$-integral and reduce to their
+modular counterparts. Rank over $\Q$ is at least the rank of a reduction,
+so (1) holds; choosing a kernel basis of $T_1$ with identity free
+coordinates in a unit chart, the restriction of $G_P$ and a nonzero
+$2\times2$ minor of the restricted pair are $p$-integral with nonzero
+reductions, so (2) and (3) hold over $\Q$. Criterion~\ref{crit:three} in
+characteristic zero then supplies a rational continuation.
+\end{proof}
+
+At a signed-permutation conjugator every entry is an integer, so every
+modular pass is a rational certificate.
+
+\subsection{The projective root reduction}
+\begin{proposition}\label{prop:rootred}
+Let $U=T/\langle P\rangle$, of dimension eight.
+\begin{enumerate}[(a)]
+\item For $v\in T$, $\lambda\ne0$ and $a\in\Q$, $N_{\lambda v+aP}=N_v$,
+and conditions (1)--(3) at $\lambda v+aP$ agree with those at $v$. Hence
+they depend only on $[\bar v]\in\PP(U)\cong\PP^7$.
+\item The conditions do not depend on the pivot.
+\item If (1) holds, then $P,v\in S$, $\dim S=8$, and $P,v$ lie in the
+common radical of $H_1|_S,H_2|_S$. Condition (3) is equivalent to
+independence of the induced forms on the six-dimensional quotient
+$S/\langle P,v\rangle$, and (2) to nonvanishing of the induced functional
+of $G_P$ there.
+\item Every $K\in N$ induces a form $\Kb$ on $U$: $P$ lies in the radical
+of $K|_T$ because $K(P)=0$ and $K_P|_T=0$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+(a) $K(\lambda v+aP)=\lambda^2K(v)+2\lambda aK_P(v)+a^2K(P)=\lambda^2K(v)$
+since $v\in T$. The rows satisfy
+$(H_i)_{\lambda v+aP}=\lambda(H_i)_v+a(H_i)_P$, so the row space of $T_1$
+and hence $S$ are unchanged, and (2), (3) only use $S$, $N_v$ and the
+pivot. (b) Another pivot is $G'=\alpha G+h$ with $\alpha\ne0$ and
+$h\in N_v$; then $h_P$ lies in the row space of $T_1$, so
+$G'_P|_S=\alpha G_P|_S$, and the corrected basis spans the same $N_v$.
+(c) $(H_i)_P(P)=2H_i(P)=0$, $(H_i)_P(v)=0$ since $v\in T$,
+$(H_i)_v(P)=(H_i)_P(v)=0$ and $(H_i)_v(v)=2H_i(v)=0$. For $x\in S$ both
+pairings $B_{H_i}(P,x)$ and $B_{H_i}(v,x)$ vanish, so $P,v$ are in the
+common radical. Under (1), $v\notin\langle P\rangle$, $\dim S=8$, and forms
+on $S$ with $P,v$ in the radical are pullbacks from the quotient. Finally
+$G_P(P)=2G(P)=0$ and $G_P(v)=0$. (d) is immediate.
+\end{proof}
+
+Thus success is a property of a point of $\PP^7$, and the third condition
+lives on a six-dimensional child quotient. Proposition~\ref{prop:rootred}
+does not help to certify a successful root, which one modular check
+already does (Lemma~\ref{lem:lift}); it is what makes the dimension
+counts of Section~\ref{sec:restricted} exact.
+
+\begin{proposition}[Openness and density]\label{prop:open}
+Fix a regular labeling and a component $Z$ of $O(n)$. The set of $C\in Z$
+with a successful root is open in the Zariski topology of $Z$. If it is
+nonempty, it contains rational $C$ in the dense open set of
+Corollary~\ref{cor:generic}, and the successful roots at such $C$ contain
+a separating rational root.
+\end{proposition}
+
+\begin{proof}
+Over the open set of $Z$ where (i) holds, the spaces $T_C/\langle P\rangle$
+form a vector bundle, and conditions (1)--(3) are nonvanishing of minors
+polynomial in $(C,v)$; so the successful pairs form an open subset of
+the projective bundle, and its projection to $Z$ is open. A nonempty
+open subset of the irreducible $Z$ meets the dense open set of
+Corollary~\ref{cor:generic} in a set containing rational points. At such a
+rational $C$ the successful roots and the separating roots are two
+nonempty open subsets of the irreducible $T_C$, and rational points of
+$T_C$ are dense.
+\end{proof}

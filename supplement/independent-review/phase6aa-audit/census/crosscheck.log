@@ -1,0 +1,2 @@
+PASS 3564 matrix and tangent comparisons; dimension/stage totals [((8, 0), 360), ((12, 0), 506), ((12, 1), 224), ((12, 3), 1866), ((12, 4), 592), ((12, 5), 16)]
+PASS 115 signed simultaneous transports including twelve coefficient matrices each

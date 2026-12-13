@@ -1,0 +1,1 @@
+c2 = D^T M D = -(o.o)^2 h, Hessian = 2M, grad C(o) = M o = g, C(o)=grad.D=0, c3 = C(D): all exact on 199 random cases

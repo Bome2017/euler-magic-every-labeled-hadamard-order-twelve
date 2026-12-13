@@ -1,0 +1,16 @@
+sigma 0 subsets 495 cache hits 0 misses 19958400 replacements 19892864 full_regular_check 0
+octonion 19946616 11690 0 58 36 0
+orientation 0 equal_prefix_pairs 159304320 identical_results_reused 107246 full_checks 175570
+orientation 1 equal_prefix_pairs 159304320 identical_results_reused 107334 full_checks 175482
+first 0 total 39916800 regular 39916800 oct 39896172 positive fixed 15976 fallback 4652 max 2 failed 0 stages 4528 0 96 28 0 negative fixed 15702 fallback 4926 max 1 failed 0 stages 4802 0 96 28 0
+first 1 total 39916800 regular 39916800 oct 39892176 positive fixed 19741 fallback 4883 max 1 failed 0 stages 4861 0 6 16 0 negative fixed 20265 fallback 4359 max 1 failed 0 stages 4337 0 6 16 0
+first 2 total 39916800 regular 39916800 oct 39897432 positive fixed 15022 fallback 4346 max 1 failed 0 stages 4210 0 96 40 0 negative fixed 15016 fallback 4352 max 1 failed 0 stages 4216 0 96 40 0
+first 3 total 39916800 regular 39916800 oct 39893364 positive fixed 18161 fallback 5275 max 1 failed 0 stages 5245 0 6 24 0 negative fixed 18716 fallback 4720 max 2 failed 0 stages 4690 0 6 24 0
+first 4 total 39916800 regular 39916800 oct 39896124 positive fixed 16443 fallback 4233 max 1 failed 0 stages 4113 0 96 24 0 negative fixed 16304 fallback 4372 max 1 failed 0 stages 4252 0 96 24 0
+first 5 total 39916800 regular 39916800 oct 39894780 positive fixed 17172 fallback 4848 max 1 failed 0 stages 4834 0 6 8 0 negative fixed 17766 fallback 4254 max 2 failed 0 stages 4240 0 6 8 0
+first 6 total 39916800 regular 39916800 oct 39889524 positive fixed 22526 fallback 4750 max 1 failed 0 stages 4670 0 72 8 0 negative fixed 22516 fallback 4760 max 1 failed 0 stages 4680 0 72 8 0
+first 7 total 39916800 regular 39916800 oct 39894384 positive fixed 18009 fallback 4407 max 1 failed 0 stages 4295 0 96 16 0 negative fixed 17304 fallback 5112 max 1 failed 0 stages 5000 0 96 16 0
+first 8 total 39916800 regular 39916800 oct 39889356 positive fixed 22398 fallback 5046 max 1 failed 0 stages 4966 0 72 8 0 negative fixed 22216 fallback 5228 max 1 failed 0 stages 5148 0 72 8 0
+first 9 total 39916800 regular 39916800 oct 39892980 positive fixed 19556 fallback 4264 max 1 failed 0 stages 4238 0 6 20 0 negative fixed 18989 fallback 4831 max 1 failed 0 stages 4805 0 6 20 0
+first 10 total 39916800 regular 39916800 oct 39890172 positive fixed 21768 fallback 4860 max 1 failed 0 stages 4780 0 72 8 0 negative fixed 21647 fallback 4981 max 2 failed 0 stages 4901 0 72 8 0
+first 11 total 39916800 regular 39916800 oct 39892320 positive fixed 20244 fallback 4236 max 2 failed 0 stages 4156 0 72 8 0 negative fixed 20155 fallback 4325 max 1 failed 0 stages 4245 0 72 8 0

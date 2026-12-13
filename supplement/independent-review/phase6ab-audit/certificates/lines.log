@@ -1,0 +1,6 @@
+two fixed projections, line D+43A+tG, rank at infinity 12
+finite certificates (triples,rows) 412 904
+common root 352 (triples,rows) 196 1568
+monic coefficient arrays SHA256 99f8ac0c88707173146df7e52847df52aca70a05a9e96ca461570088d81d9033
+negative controls reproduced both legacy zero-gcd false positives
+strict gcd rejects all-zero projections, accepts zero followed by unit

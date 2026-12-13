@@ -1,0 +1,1 @@
+{"seed": 3, "n": 12, "labelings": 400, "frames_per": 12, "f2fail_only": true, "tally": {"  applies where F2 fails": 197, "  applies, direct success": 197, "F2=False": 197, "comp=False": 197, "frames": 197, "labelings with a frame where theorem 34.1 applies": 167, "ss=True r6fin=True": 197, "theorem 34.1 applies": 197}, "ss_r6_disagree": 0}

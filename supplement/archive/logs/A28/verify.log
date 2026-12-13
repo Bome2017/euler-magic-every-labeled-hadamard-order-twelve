@@ -1,0 +1,11 @@
+(1) f, G from unit-diagonal patterns = direct computation from H on 400 (labeling, 4-set, orientation) cases; mismatches: 0
+(2) criterion vs exact sympy solve: agree on 400 of 400 random pairs (102 solvable)
+(3) signed-permutation-good pairs that fail the continuous criterion: 0 of 6542848 sampled
+(4) sigma-invariant 4-sets: unit-diagonal patterns admitting a continuous distinguished frame: 1600 of 4096
+(5) sym/sym: 2944 of 4096 pass
+(5) sym/anti: 4096 of 4096 pass
+(5) anti/sym: 4096 of 4096 pass
+(5) anti/anti: 4096 of 4096 pass
+(5) constant first mark (+ and -) with any symmetric second: 64 and 64 of 64 pass
+    orientation 0: f(const+) = [0, 0, 0], G(const+) = [[4, 0, 0], [0, 4, 0], [0, 0, 4]] ; f(const-) = [0, 0, 0], G(const-) diag = [4, 4, 4] ; max |f| over symmetric patterns = 0
+    orientation 1: f(const+) = [0, 0, 0], G(const+) = [[4, 0, 0], [0, 4, 0], [0, 0, 4]] ; f(const-) = [0, 0, 0], G(const-) diag = [4, 4, 4] ; max |f| over symmetric patterns = 0

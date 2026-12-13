@@ -1,0 +1,6 @@
+PASS 130 signed-frame reconstructions by Fano multiplication
+target row, source line, slot 73493 73494 9
+sigma index 2 pi [0, 7, 4, 2, 9, 3, 5, 1, 11, 8, 10, 6]
+signed 1-based column images [ -1   2   3  -4 -10  12   9 -11  -6  -8   5   7]
+ten statuses ['H1,H2 dependent on S', 'H1,H2 dependent on S', 'H1,H2 dependent on S', 'H1,H2 dependent on S', 'H1,H2 dependent on S', 'H1,H2 dependent on S', 'H1,H2 dependent on S', 'H1,H2 dependent on S', 'H1,H2 dependent on S', 'H1,H2 dependent on S']
+target sha256 ab09acf05269d71fb4728ffe7ad2380e3e70b3cd57eb6c49e19ddac44e555288

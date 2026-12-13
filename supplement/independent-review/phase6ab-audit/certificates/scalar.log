@@ -1,0 +1,4 @@
+PASS original order-12 log sc12 aa632ba0d082af19cd018cfce9a38636b550de494ceb04f083b0602c2b249eba
+{"seed": 33, "n": 12, "base": 0, "labelings": 300, "frames_per": 20, "tally": {"corollary 33.5 certifies": 3, "detail g3=True F3=False r=8 lambda=2 ranks=[5, 5] proportional=False": 2, "detail g3=True F3=True r=8 lambda=2 ranks=[5, 5] proportional=False": 3, "direct success": 5, "scalar frames": 5}}
+additional checks []
+PASS fixed scalar inputs d367eec2ff74894c956846157c1db41c66577b19837bcb82d02756e75c28d62c

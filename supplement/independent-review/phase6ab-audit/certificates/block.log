@@ -1,0 +1,4 @@
+PASS original order-12 log bs12 806939588576febbab6a3c4598f7c3dc5942077376ef9d58c9ec017c8a602a92
+{"seed": 1, "n": 12, "labelings": 100, "frames_per": 4, "tally": {"frames": 400, "g3": 400, "F2": 384, "F3": 275, "F3w (when F3 not certified)": 125, "proposition applies": 384, "  of which direct success": 384, "labelings with a frame where the proposition applies": 100}}
+additional checks [('strong', 265), ('valid positive line exits', 125), ('weak only', 119), ('weak with repeated D or A eigenvalue', 119)]
+labelings with a strong certificate 97

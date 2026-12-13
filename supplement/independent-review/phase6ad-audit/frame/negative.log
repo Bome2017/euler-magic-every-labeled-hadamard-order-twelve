@@ -1,0 +1,2 @@
+PASS accepted finite-X8 entries reused, remaining distinct triples tested 196
+weighted (compression, X8 finite, B finite) [((False, False, False), 16), ((True, False, False), 1056), ((True, False, True), 496), ((True, True, True), 904)]

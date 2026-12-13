@@ -1,0 +1,5 @@
+curve degree 8
+identities at 17 points: skipped (see first run)
+t=2^-8240*1e-2: nonzero entries True, distinct squares 144/144, F=1.169e-04, Delta=1.292e-09, Delta/F=0.000011
+t=2^-8240*1e-4: nonzero entries True, distinct squares 144/144, F=1.183e-06, Delta=6.827e-13, Delta/F=0.000001
+t=2^-8240*1e-6: nonzero entries True, distinct squares 144/144, F=1.183e-08, Delta=1.162e-14, Delta/F=0.000001

@@ -1,0 +1,22 @@
+gradient ranks by orbit (1,2,3) [(88, 54808, 904), (0, 16192, 456), (24, 15880, 64), (32, 21312, 1048), (0, 15976, 0)]
+gradient rank totals [144, 124168, 2472] distinct full-rank triples 608
+exact classification: compression coefficients (G,D,A), rank, line max (0 indicates finite), triples, rows
+(0, 0, 0) 0 4 2 16
+(0, 1, -1) 2 0 412 904
+(0, 1, -1) 2 6 20 160
+(0, 1, -1) 2 7 36 288
+(0, 1, -1) 2 8 64 512
+(0, 1, -1) 4 6 12 96
+(0, 1, -1) 4 7 18 144
+(0, 1, -1) 4 8 12 96
+(8, 0, 1) 4 6 4 32
+(8, 0, 1) 4 7 1 8
+(8, 0, 1) 4 8 3 24
+(8, 1, 0) 4 6 4 32
+(8, 1, 0) 4 7 1 8
+(8, 1, 0) 4 8 3 24
+(16, 1, 1) 4 6 2 16
+(16, 1, 1) 4 8 14 112
+totals: compressed finite, compressed curve, uncompressed finite, uncompressed curve
+triples [412, 194, 0, 2] rows [904, 1552, 0, 16]
+index sha256 b7cd6a837036fedc0341f2cd9b1345340240ce18e9709c6deea753bf1b3f1010

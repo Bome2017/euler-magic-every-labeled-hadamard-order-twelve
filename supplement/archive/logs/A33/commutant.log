@@ -1,0 +1,23 @@
+{
+"tally": {
+"ss true seen": 2032,
+"ss=False: commutant dim 2, skew part rank 0, commute=False, deg gcd(f,f') of Z_D=1, comp=True": 32,
+"ss=False: commutant dim 2, skew part rank 0, commute=False, deg gcd(f,f') of Z_D=5, comp=True": 32,
+"ss=False: commutant dim 3, skew part rank 0, commute=False, deg gcd(f,f') of Z_D=1, comp=True": 64,
+"ss=False: commutant dim 3, skew part rank 0, commute=False, deg gcd(f,f') of Z_D=3, comp=True": 48,
+"ss=False: commutant dim 5, skew part rank 1, commute=False, deg gcd(f,f') of Z_D=2, comp=True": 16,
+"ss=False: commutant dim 6, skew part rank 0, commute=False, deg gcd(f,f') of Z_D=1, comp=True": 32,
+"ss=False: commutant dim 6, skew part rank 0, commute=False, deg gcd(f,f') of Z_D=3, comp=True": 16,
+"ss=False: commutant dim 6, skew part rank 1, commute=False, deg gcd(f,f') of Z_D=2, comp=True": 48,
+"ss=False: commutant dim 6, skew part rank 1, commute=False, deg gcd(f,f') of Z_D=5, comp=True": 32,
+"ss=False: commutant dim 7, skew part rank 1, commute=False, deg gcd(f,f') of Z_D=1, comp=True": 72,
+"ss=False: commutant dim 7, skew part rank 1, commute=False, deg gcd(f,f') of Z_D=3, comp=True": 32,
+"ss=False: commutant dim 8, skew part rank 2, commute=False, deg gcd(f,f') of Z_D=5, comp=False": 16,
+"ss=True: commutant dim 1, skew part rank 0, commute=False, deg gcd(f,f') of Z_D=0, comp=True": 269,
+"ss=True: commutant dim 1, skew part rank 0, commute=False, deg gcd(f,f') of Z_D=3, comp=True": 4,
+"ss=True: commutant dim 2, skew part rank 0, commute=False, deg gcd(f,f') of Z_D=0, comp=True": 84,
+"ss=True: commutant dim 3, skew part rank 0, commute=False, deg gcd(f,f') of Z_D=0, comp=True": 20,
+"ss=True: commutant dim 3, skew part rank 0, commute=False, deg gcd(f,f') of Z_D=1, comp=True": 7,
+"ss=True: commutant dim 5, skew part rank 0, commute=False, deg gcd(f,f') of Z_D=1, comp=True": 16
+}
+}

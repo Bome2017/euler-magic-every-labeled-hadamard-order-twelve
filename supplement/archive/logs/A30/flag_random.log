@@ -1,0 +1,5 @@
+{"seed": 1, "n": 12, "want": "regular", "labelings": 1000, "time": 2.8, "tally": {"aligned+": {"pass": 1000, "fail": 0}, "aligned-": {"pass": 1000, "fail": 0}, "random+": {"pass": 1000, "fail": 0}, "random-": {"pass": 1000, "fail": 0}}}
+{"seed": 2, "n": 20, "want": "regular", "labelings": 300, "time": 1.3, "tally": {"aligned+": {"pass": 300, "fail": 0}, "aligned-": {"pass": 300, "fail": 0}, "random+": {"pass": 300, "fail": 0}, "random-": {"pass": 300, "fail": 0}}}
+{"seed": 3, "n": 28, "want": "regular", "labelings": 60, "time": 0.4, "tally": {"aligned+": {"pass": 60, "fail": 0}, "aligned-": {"pass": 60, "fail": 0}, "random+": {"pass": 60, "fail": 0}, "random-": {"pass": 60, "fail": 0}}}
+{"seed": 4, "n": 12, "want": "singular", "labelings": 0, "time": 1.7, "tally": {}}
+{"seed": 5, "n": 20, "want": "singular", "labelings": 0, "time": 1.0, "tally": {}}

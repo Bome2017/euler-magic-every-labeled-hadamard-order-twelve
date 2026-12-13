@@ -1,0 +1,14 @@
+gradient-3 rows 2472 indexed full triples 608 ordered pairs 242 distinct spans 121
+ordered full-gradient pencils and exact simple bits 48da08a0902264ec63f0364fae4b411ec867ebfbae45d67d2dd7bc401be3c81d
+discriminant zero spans 23 exact repeated-root checks 1311
+nonzero spans 98 all with simple direction [1:-28]
+(compression, delta zero) rows [((0, True), 16), ((1, False), 2032), ((1, True), 424)]
+(total, symmetric, skew) dimensions on degenerate rows [((2, 2, 0), 64), ((3, 3, 0), 112), ((5, 4, 1), 16), ((6, 5, 1), 80), ((6, 6, 0), 48), ((7, 6, 1), 104), ((8, 6, 2), 16)]
+degenerate (fixed, generic) multiplicities at 8*(b+c) by pencils [((1, 2), 12), ((2, 2), 10), ((2, 4), 1)]
+same counts by rows [((1, 2), 224), ((2, 2), 200), ((2, 4), 16)]
+nondegenerate comparison 400, commutant dimensions [(1, 273), (2, 84), (3, 27), (5, 16)]
+all nondegenerate rows, commutant dimensions [(1, 1120), (2, 472), (3, 192), (4, 160), (5, 16), (6, 24), (7, 48)]
+PASS exact bases and modular upper bounds, noncommutation, original commutant table
+PASS pencils.jsonl d18962c746c54a2c34a5acaf198f46c02d6b5645cc1c87b252bdfb1156dad60d
+PASS kernels.jsonl 4409a4810b5376c2eda441be4c197bafe9daa41aa8aafa772785fdb0c3842ee1
+PASS rows.tsv fb325471dd0e8cb34c1ad9840adf7a8f101ccae8176feb5fb66f000e40a8d7ee
